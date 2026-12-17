@@ -17,7 +17,7 @@ The website build starts after the permit research is settled.
 
 A small release that answers one case well: **a non-EU researcher or doctoral candidate with an offer from a Croatian institution.**
 
-- [ ] Study, research, or stay and work permit: which applies to you
+- [ ] Study, research, or stay and work permit: how to find out which applies to you
 - [ ] What to ask your institution before you accept
 - [ ] Hosting agreements and applying for residence
 - [ ] First 72 hours and first 30 days
