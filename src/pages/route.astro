@@ -1,0 +1,93 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { PHASES } from "../data/route";
+import { url } from "../site";
+
+const label = { phd: "PhD candidates", postdoc: "Postdocs", visiting: "Visiting researchers" };
+---
+<Page title="Your route" intro="Choose your situation to see the steps that apply to you, in the usual order. Some can run at the same time.">
+  <form class="choose" id="choose" hidden>
+    <fieldset>
+      <legend>I am coming as a</legend>
+      <label><input type="radio" name="who" value="phd" checked /> PhD candidate</label>
+      <label><input type="radio" name="who" value="postdoc" /> Postdoc</label>
+      <label><input type="radio" name="who" value="visiting" /> Visiting researcher</label>
+    </fieldset>
+    <fieldset>
+      <legend>Do I need a visa to enter Croatia?</legend>
+      <label><input type="radio" name="visa" value="yes" /> Yes</label>
+      <label><input type="radio" name="visa" value="no" /> No</label>
+      <label><input type="radio" name="visa" value="any" checked /> Not sure</label>
+    </fieldset>
+  </form>
+  <p id="count" role="status"></p>
+  <p>
+    Not sure about the visa? Select your country in the
+    <a href="https://mvep.gov.hr/services-for-citizens/consular-information-22802/visas-22807/visa-requirements-overview-22879/22879">foreign ministry's overview</a>.
+  </p>
+
+  {PHASES.map((phase) => (
+    <section class="phase">
+      <h2>{phase.title}</h2>
+      <ol class="trail">
+        {phase.steps.map((s) => (
+          <li data-who={s.who.join(" ")} data-visa={s.visa ?? "any"}>
+            <h3>{s.title}</h3>
+            <dl class="facts">
+              <div><dt>Who acts:</dt><dd>{s.actor}</dd></div>
+              {s.time && <div><dt>Time:</dt><dd>{s.time}</dd></div>}
+              {s.visa && <div><dt>Applies if:</dt><dd>{s.visa === "yes" ? "you need a visa to enter" : "you can enter without a visa"}</dd></div>}
+            </dl>
+            <noscript><p>For: {s.who.map((w) => label[w]).join(", ")}</p></noscript>
+            <p>{s.text} {s.sources.map((id) => <><Src id={id} />{" "}</>)}</p>
+            {s.link && <p><a href={url(s.link[0])}>{s.link[1]}</a></p>}
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+
+  <div class="note">
+    <h2>How long does it all take?</h2>
+    <p>
+      If degree recognition, the work permit and the visa run one after another, published limits
+      alone come to five months or more, before any visa waiting time: up to two months for
+      university recognition <Src id="academic-recognition" /> and 90 days for the permit, which can
+      be extended by 30 <Src id="permit-decision-time" />. Ask which steps can overlap, and don't
+      resign or end a lease until your permit is granted.
+    </p>
+  </div>
+
+  <script>
+    const form = document.querySelector<HTMLFormElement>("#choose")!;
+    const count = document.querySelector<HTMLElement>("#count")!;
+    const steps = [...document.querySelectorAll<HTMLElement>(".trail > li")];
+    const params = new URLSearchParams(location.search);
+    for (const name of ["who", "visa"]) {
+      const input = [...form.querySelectorAll<HTMLInputElement>(`input[name="${name}"]`)]
+        .find((i) => i.value === params.get(name));
+      if (input) input.checked = true;
+    }
+    function update() {
+      const data = new FormData(form);
+      const who = String(data.get("who"));
+      const visa = String(data.get("visa"));
+      let shown = 0;
+      for (const li of steps) {
+        const forMe = li.dataset.who!.split(" ").includes(who);
+        const visaOk = visa === "any" || li.dataset.visa === "any" || li.dataset.visa === visa;
+        li.hidden = !(forMe && visaOk);
+        if (!li.hidden) shown++;
+      }
+      document.querySelectorAll<HTMLElement>(".phase").forEach((p) => {
+        p.hidden = !p.querySelector(".trail > li:not([hidden])");
+      });
+      count.textContent = `${shown} steps apply to you.`;
+      history.replaceState(null, "", `?who=${who}&visa=${visa}`);
+    }
+    form.hidden = false;
+    form.addEventListener("change", update);
+    update();
+  </script>
+</Page>

@@ -1,0 +1,134 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+---
+<Page title="Pay and budget" intro="Estimate your monthly take-home pay, then how much you need before the first salary arrives.">
+  <h2 id="salary">Take-home pay, 2026</h2>
+  <form class="calc" id="pay">
+    <div>
+      <div class="field">
+        <label for="post">Post</label>
+        <select id="post">
+          <option value="2060.25">Assistant (PhD candidate)</option>
+          <option value="2613.75">Senior assistant (postdoc)</option>
+          <option value="">Another salary</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="gross">Gross monthly pay, EUR</label>
+        <input id="gross" type="number" min="1300" max="50000" step="0.01" value="2060.25" inputmode="decimal" required />
+        <small>From EUR 1,300 up; extra relief applies below that.</small>
+      </div>
+      <div class="field">
+        <label for="low">Lower municipal tax rate, %</label>
+        <input id="low" type="number" min="0" max="40" step="0.1" value="20" inputmode="decimal" required />
+        <small>20% is the default where a municipality sets none.</small>
+      </div>
+      <div class="field">
+        <label for="high">Higher municipal tax rate, %</label>
+        <input id="high" type="number" min="0" max="50" step="0.1" value="30" inputmode="decimal" required />
+      </div>
+    </div>
+    <div class="result" aria-live="polite">
+      <table>
+        <tbody>
+          <tr><td>Gross pay</td><td id="r-gross"></td></tr>
+          <tr><td>Pension contributions, 20%</td><td id="r-pension"></td></tr>
+          <tr><td>Income tax</td><td id="r-tax"></td></tr>
+          <tr class="total"><td>Take-home pay</td><td id="r-net"></td></tr>
+        </tbody>
+      </table>
+      <p id="pay-error" role="alert"></p>
+    </div>
+  </form>
+  <p>
+    The estimate assumes one job, the EUR 600 basic allowance and no dependants or other tax relief.
+    Employer health insurance is paid on top and does not reduce your pay.
+    <Src id="income-tax-2026" /> <Src id="contribution-rates" />
+  </p>
+  <p>
+    The two presets are public-service rates without supplements, such as the one for years of
+    service. Your contract may differ. <Src id="public-pay" /> Find your municipality's rates on the
+    <a href="https://porezna-uprava.gov.hr/hr/stope-godisnjeg-poreza-na-dohodak-za-2026-godinu/8166">Tax Administration's 2026 page</a>.
+    Rates can change on 1 January.
+  </p>
+
+  <h2 id="budget">Money until the first salary</h2>
+  <p>Enter your own figures. We don't suggest prices, because we have no reliable, dated source for them yet.</p>
+  <form class="calc" id="budget-form">
+    <div>
+      <div class="field"><label for="weeks">Weeks from arrival to first salary</label><input id="weeks" type="number" min="0" max="52" step="1" inputmode="numeric" /><small>Ask payroll. If you arrive just after a pay run, it can be well over a month.</small></div>
+      <div class="field"><label for="temp">Temporary accommodation, total EUR</label><input id="temp" type="number" min="0" step="1" inputmode="decimal" /></div>
+      <div class="field"><label for="rent">Monthly rent, EUR</label><input id="rent" type="number" min="0" step="1" inputmode="decimal" /></div>
+      <div class="field"><label for="upfront">Months of rent paid upfront, including the deposit</label><input id="upfront" type="number" min="0" max="12" step="1" value="2" inputmode="numeric" /><small>2 means one month's rent and a one-month deposit.</small></div>
+      <div class="field"><label for="living">Food, transport and phone per week, EUR</label><input id="living" type="number" min="0" step="1" inputmode="decimal" /></div>
+      <div class="field"><label for="other">Flights, agency fee and other one-off costs, EUR</label><input id="other" type="number" min="0" step="1" inputmode="decimal" /></div>
+      <div class="field"><label for="permit">Permit and visa fees you pay</label>
+        <select id="permit">
+          <option value="208.46">Work permit and visa D (EUR 208.46)</option>
+          <option value="115.46">Work permit only (EUR 115.46)</option>
+          <option value="180.59">Research permit and visa D (EUR 180.59)</option>
+          <option value="87.59">Research permit only (EUR 87.59)</option>
+          <option value="0">None</option>
+        </select>
+      </div>
+    </div>
+    <div class="result" aria-live="polite">
+      <table>
+        <tbody>
+          <tr><td>Housing</td><td id="b-housing"></td></tr>
+          <tr><td>Daily costs</td><td id="b-living"></td></tr>
+          <tr><td>Fees and one-off costs</td><td id="b-other"></td></tr>
+          <tr class="total"><td>Needed before first salary</td><td id="b-total"></td></tr>
+        </tbody>
+      </table>
+      <p>Add a reserve for a late permit, a late salary or a second deposit.</p>
+    </div>
+  </form>
+  <p>If you stay longer than the months paid upfront, the extra rent is included. The deposit counts as one of the upfront months. Fees: <Src id="permit-filing" /> <Src id="residence-fees" /> <Src id="visa-d" /></p>
+
+  <script>
+    import { monthlyPay, startBudget } from "../lib/money";
+    const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const num = (id: string) => Math.max(0, Number(el<HTMLInputElement>(id).value) || 0);
+    const eur = new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR" });
+    const put = (id: string, n: number) => { el(id).textContent = eur.format(n); };
+
+    const pay = el<HTMLFormElement>("pay");
+    const post = el<HTMLSelectElement>("post");
+    const gross = el<HTMLInputElement>("gross");
+    function showPay() {
+      const ok = pay.checkValidity();
+      el("pay-error").textContent = ok ? "" : "Enter a gross salary from EUR 1,300 to EUR 50,000 and both tax rates.";
+      if (!ok) {
+        for (const id of ["r-gross", "r-pension", "r-tax", "r-net"]) el(id).textContent = "–";
+        return;
+      }
+      const r = monthlyPay(num("gross"), num("low"), num("high"));
+      put("r-gross", r.gross); put("r-pension", -r.pension); put("r-tax", -r.tax); put("r-net", r.net);
+    }
+    post.addEventListener("change", () => {
+      if (post.value) gross.value = post.value;
+      else { gross.value = ""; gross.focus(); }
+      showPay();
+    });
+    gross.addEventListener("input", () => {
+      post.value = [...post.options].some((o) => o.value === gross.value) ? gross.value : "";
+    });
+    pay.addEventListener("input", (e) => { if (e.target !== post) showPay(); });
+    pay.addEventListener("submit", (e) => e.preventDefault());
+
+    const budget = el<HTMLFormElement>("budget-form");
+    function showBudget() {
+      const r = startBudget({
+        weeks: num("weeks"), temporary: num("temp"), rent: num("rent"), upfrontMonths: num("upfront"),
+        weekly: num("living"), oneOff: num("other"), fees: num("permit"),
+      });
+      put("b-housing", r.housing); put("b-living", r.living); put("b-other", r.other); put("b-total", r.total);
+    }
+    budget.addEventListener("input", showBudget);
+    budget.addEventListener("submit", (e) => e.preventDefault());
+    showPay();
+    showBudget();
+  </script>
+</Page>

@@ -1,0 +1,83 @@
+---
+import Page from "../layouts/Page.astro";
+import institutions from "../data/institutions.json";
+import { REPO } from "../site";
+
+const TYPES: Record<string, string> = {
+  "public-university": "Public university",
+  "private-university": "Private university",
+  "public-research-institute": "Public research institute",
+};
+const listed = institutions
+  .filter((i) => i.status !== "lead")
+  .sort((a, b) => a.name_en.localeCompare(b.name_en));
+const cities = [...new Set(listed.map((i) => i.city))].sort((a, b) => a.localeCompare(b, "hr"));
+---
+<Page title="Institutions" intro="Universities award doctorates. Public institutes employ researchers, and their PhD candidates enrol at a university.">
+  <form class="choose" id="filter" hidden>
+    <div class="field">
+      <label for="q">Name, in English or Croatian</label>
+      <input id="q" type="search" autocomplete="off" />
+    </div>
+    <div class="field">
+      <label for="city">City</label>
+      <select id="city"><option value="">All cities</option>{cities.map((c) => <option>{c}</option>)}</select>
+    </div>
+    <div class="field">
+      <label for="type">Type</label>
+      <select id="type"><option value="">All types</option>{Object.entries(TYPES).map(([v, t]) => <option value={v}>{t}</option>)}</select>
+    </div>
+  </form>
+  <p id="found" role="status">{listed.length} institutions</p>
+  <div class="scroll">
+    <table class="wide">
+      <thead><tr><th>Institution</th><th>City</th><th>Type</th></tr></thead>
+      <tbody id="rows">
+        {listed.map((i) => (
+          <tr data-name={`${i.name_en} ${i.name_hr}`} data-city={i.city} data-type={i.type}>
+            <th>{i.name_en}<br /><span lang="hr" style="font-weight:400">{i.name_hr}</span></th>
+            <td>{i.city}</td>
+            <td>{TYPES[i.type]}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <div class="note">
+    <h2>This list is incomplete</h2>
+    <p>
+      At least one public and three private universities are missing, and faculties are not listed
+      yet. Some names come from a 2018 list or a university ranking site. Websites, doctoral
+      programmes and hosting accreditation will be added once checked.
+      <a href={`${REPO}/issues`}>Suggest a correction</a>
+    </p>
+  </div>
+  <script>
+    const plain = (s: string) =>
+      s.toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const form = document.querySelector<HTMLFormElement>("#filter")!;
+    const q = document.querySelector<HTMLInputElement>("#q")!;
+    const city = document.querySelector<HTMLSelectElement>("#city")!;
+    const type = document.querySelector<HTMLSelectElement>("#type")!;
+    const found = document.querySelector<HTMLElement>("#found")!;
+    const rows = [...document.querySelectorAll<HTMLTableRowElement>("#rows tr")];
+    function update() {
+      const words = plain(q.value).split(/\s+/).filter(Boolean);
+      let n = 0;
+      for (const r of rows) {
+        const name = plain(r.dataset.name!);
+        r.hidden = !(
+          words.every((w) => name.includes(w)) &&
+          (!city.value || r.dataset.city === city.value) &&
+          (!type.value || r.dataset.type === type.value)
+        );
+        if (!r.hidden) n++;
+      }
+      found.textContent = n ? `${n} ${n === 1 ? "institution" : "institutions"}` : "No match. Try fewer letters or another city.";
+    }
+    form.hidden = false;
+    form.addEventListener("input", update);
+    form.addEventListener("submit", (e) => e.preventDefault());
+    update();
+  </script>
+</Page>

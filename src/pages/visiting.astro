@@ -1,0 +1,53 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="Visiting researchers" intro="What you need depends on how long you stay, what you will do, and whether you already live in the EU.">
+  <div class="scroll">
+    <table class="wide">
+      <thead><tr><th>Your visit</th><th>What to look into</th><th>Keep in mind</th></tr></thead>
+      <tbody>
+        <tr>
+          <th>Conference or meeting</th>
+          <td>Short-stay rules, and a visa if your nationality needs one <Src id="schengen-90-180" /></td>
+          <td>Lecturers at organised conferences are listed under the work registration certificate, so ask the organiser if you are speaking. <Src id="short-visit-work" /></td>
+        </tr>
+        <tr>
+          <th>Research visit, up to 90 days</th>
+          <td>A work registration certificate, filed with the police before the work starts <Src id="short-visit-work" /></td>
+          <td>Covers up to 90 days in a calendar year, and costs EUR 39.82.</td>
+        </tr>
+        <tr>
+          <th>Longer research stay</th>
+          <td>Temporary stay for research, with a hosting agreement <Src id="residence-research-conditions" /></td>
+          <td>The institution needs approval or accreditation first. Approval covers projects of at least three months. <Src id="hosting-agreement-as-contract" /></td>
+        </tr>
+        <tr>
+          <th>You hold a research permit from another EEA country</th>
+          <td>Short-term mobility: up to 180 days in any 360 without a Croatian permit <Src id="residence-research-conditions" /></td>
+          <td>You must notify the police, and you need a hosting agreement from the other country.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Counting your days</h2>
+  <p>
+    Short stays are limited to 90 days in any 180 across the whole Schengen area. Days in Austria or
+    Italy count too. <Src id="schengen-90-180" /> This limit and the 90 days of permitted work are
+    separate: you have to satisfy both.
+  </p>
+
+  <h2>Ask your host</h2>
+  <ol>
+    <li>Which permission do I need for the work I will do, and who files it?</li>
+    <li>Are you accredited to host researchers from outside the EEA?</li>
+    <li>Which insurance do you require, and does it cover lab or field work?</li>
+    <li>Will I be paid or reimbursed in Croatia? If so, do I need an OIB first?</li>
+  </ol>
+
+  <h2>Not covered yet</h2>
+  <p>Tax on fees and scholarships, and the rules for people who already live in another EU country but hold no research permit there.</p>
+  <p><a href={url("/route/?who=visiting")}>See every step for visiting researchers</a></p>
+</Page>

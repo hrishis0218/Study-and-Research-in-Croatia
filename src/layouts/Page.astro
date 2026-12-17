@@ -1,0 +1,114 @@
+---
+import "@fontsource/zilla-slab/500.css";
+import "@fontsource/zilla-slab/700.css";
+import "@fontsource/atkinson-hyperlegible-next/400.css";
+import "@fontsource/atkinson-hyperlegible-next/600.css";
+import "../styles/site.css";
+import sources from "../data/source-register.json";
+import { DRAFT, NAV, REPO, SITE_NAME, url } from "../site";
+
+interface Props {
+  title: string;
+  intro?: string;
+  home?: boolean;
+}
+const { title, intro, home = false } = Astro.props;
+const here = Astro.url.pathname;
+const checked = sources.map((s) => s.last_checked).sort().at(-1)!;
+const checkedText = new Date(`${checked}T00:00:00Z`).toLocaleDateString("en-GB", {
+  day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+});
+const primary = ["/route/", "/permits/", "/money/", "/institutions/"];
+const all = NAV.flatMap((g) => g.links);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{home ? SITE_NAME : `${title} | ${SITE_NAME}`}</title>
+    <meta name="description" content={intro ?? "A guide for PhD candidates, postdocs and visiting researchers coming to Croatia."} />
+    {DRAFT && <meta name="robots" content="noindex" />}
+    <link rel="icon" type="image/svg+xml" href={url("/favicon.svg")} />
+    <script is:inline>
+      try {
+        if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    {DRAFT && (
+      <p class="draft">
+        Draft. No person has reviewed these pages yet, so check each step with the responsible office.
+      </p>
+    )}
+    <header class="top">
+      <a class="brand" href={url("/")}><span class="mark" aria-hidden="true"></span>{SITE_NAME}</a>
+      <nav class="primary" aria-label="Main">
+        {all.filter(([p]) => primary.includes(p)).map(([p, t]) => (
+          <a href={url(p)} aria-current={here === url(p) ? "page" : undefined}>{t}</a>
+        ))}
+      </nav>
+      <button class="theme" type="button" aria-pressed="false">Dark mode</button>
+      <details class="menu">
+        <summary>All pages</summary>
+        <div class="sheet">
+          {NAV.map((g) => (
+            <div>
+              <p>{g.title}</p>
+              <ul>
+                {g.links.map(([p, t]) => (
+                  <li><a href={url(p)} aria-current={here === url(p) ? "page" : undefined}>{t}</a></li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </details>
+    </header>
+    <main id="main">
+      {!home && (
+        <div class="head">
+          <h1>{title}</h1>
+          {intro && <p class="intro">{intro}</p>}
+        </div>
+      )}
+      <slot />
+    </main>
+    <footer>
+      <p>
+        Sources last checked {checkedText}. General information, not legal, tax or immigration advice.
+      </p>
+      <p>
+        <a href={url("/about/")}>How this guide works</a>
+        <a href={`${REPO}/issues`}>Report a mistake</a>
+      </p>
+    </footer>
+    <script>
+      const root = document.documentElement;
+      const button = document.querySelector<HTMLButtonElement>(".theme")!;
+      const show = () => button.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+      show();
+      button.addEventListener("click", () => {
+        const dark = root.dataset.theme !== "dark";
+        if (dark) root.dataset.theme = "dark";
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem("theme", dark ? "dark" : "light");
+        } catch {}
+        show();
+      });
+      const menu = document.querySelector<HTMLDetailsElement>(".menu")!;
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && menu.open) {
+          menu.open = false;
+          menu.querySelector("summary")!.focus();
+        }
+      });
+      document.addEventListener("click", (e) => {
+        if (!menu.contains(e.target as Node)) menu.open = false;
+      });
+    </script>
+  </body>
+</html>

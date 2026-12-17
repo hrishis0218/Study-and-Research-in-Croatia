@@ -1,0 +1,45 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="Postdocs" intro="A postdoc in Croatia is usually a fixed-term job under an official title you may not recognise.">
+  <h2>The job title</h2>
+  <p>
+    The usual post is <em>viši asistent</em> (senior assistant). It needs a doctorate, and the
+    contract can last up to four years. <Src id="phd-post-classification" /> The older title
+    <em>poslijedoktorand</em> was converted to <em>viši asistent</em> in public-service pay rules.
+    <Src id="public-pay" />
+  </p>
+  <p>
+    It ranks above <em>asistent</em> but is still a fixed-term associate post. A permanent career
+    starts with a separate scientific or scientific-teaching post, filled through its own
+    competition.
+  </p>
+
+  <h2>Your permit</h2>
+  <p>
+    The same two routes apply as for employed PhD candidates: a stay and work permit, or temporary
+    stay for research with a hosting agreement. <a href={url("/permits/")}>Compare them</a> before
+    you agree to either.
+  </p>
+
+  <h2>If you have just defended</h2>
+  <ul>
+    <li>Ask what proof of the doctorate the employer accepts before the diploma is issued.</li>
+    <li>A foreign doctorate may need assessment by AZVO before you can be hired. <Src id="degree-assessment" /></li>
+    <li>If you already live in Croatia, ask whether the new post is an extension of your permit or needs a new one.</li>
+  </ul>
+
+  <h2>Where to look</h2>
+  <ul>
+    <li><a href="https://euraxess.ec.europa.eu/jobs/search">EURAXESS</a>, the European portal for research jobs</li>
+    <li><a href="https://hrzz.hr/en/">Croatian Science Foundation (HRZZ)</a>, the main national funder</li>
+    <li><a href="https://marie-sklodowska-curie-actions.ec.europa.eu/">Marie Skłodowska-Curie Actions</a>, EU fellowships you apply for with a host</li>
+    <li>The vacancy pages of <a href={url("/institutions/")}>universities and institutes</a></li>
+  </ul>
+
+  <h2>Not covered yet</h2>
+  <p>Fellowship rules, grant eligibility, and the route from a postdoc to a permanent post.</p>
+  <p><a href={url("/route/?who=postdoc")}>See every step for postdocs</a></p>
+</Page>

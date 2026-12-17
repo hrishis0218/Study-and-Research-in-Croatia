@@ -1,0 +1,42 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="Before you accept" intro="Ask these questions in writing while you can still negotiate. A good institution will have the answers ready.">
+  <h2>Contract and permit</h2>
+  <ol>
+    <li>Will I get an employment contract, a hosting agreement or both? A hosting agreement can also count as the employment contract. <Src id="hosting-agreement-as-contract" /></li>
+    <li>Which permit have your recent researchers from outside the EU held, and under which article of the Aliens Act? <a href={url("/permits/#article")}>Why the article matters</a></li>
+    <li>Are you accredited to host researchers from outside the EEA? If not, how long will approval take?</li>
+    <li>Who files the application, and how long has it taken recently?</li>
+    <li>What is my exact job title in Croatian?</li>
+  </ol>
+
+  <h2>Money</h2>
+  <ol>
+    <li>What is the gross monthly salary, and the likely net amount?</li>
+    <li>When will I be paid for the first time if I start on the planned date?</li>
+    <li>Do you pay for travel, the visa, permits, translations or degree recognition?</li>
+    <li>For PhD candidates: do you pay all tuition fees, for how many years?</li>
+  </ol>
+
+  <h2>Work and time</h2>
+  <ol>
+    <li>When does the contract end, and can the funding be extended?</li>
+    <li>What happens if the thesis or project is not finished by then?</li>
+    <li>How much teaching is expected, and in which language?</li>
+    <li>Does my degree need assessment before I can sign?</li>
+  </ol>
+
+  <h2>Settling in</h2>
+  <ol>
+    <li>Who is my contact for the police, the tax office and HZZO, and will someone come with me?</li>
+    <li>Can you help with temporary housing for the first weeks?</li>
+    <li>If my family is coming, when can they apply? <a href={url("/family/")}>Family rules</a></li>
+  </ol>
+
+  <div class="note">
+    <p>Don't resign, sell belongings or book flights that can't be refunded until the permit, and any visa you need, has been granted.</p>
+  </div>
+</Page>

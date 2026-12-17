@@ -14,6 +14,7 @@ Carried out by Claude (AI) with web search and automated page reading, then exte
 | Address registration deadline | MUP's English page says 3 days. NN 55/26 changed this to 15 days, and MUP's Croatian page agrees. | **Settled: 15 days** |
 | Staying on after research | EU portal says one year plus one more. Art. 76 says up to one year, not extendable. | Use Art. 76, marked unresolved |
 | Student working hours | MUP's English page says 20 a week. NN 55/26 and MUP's Croatian page say 25. | **Settled: 25** |
+| Visa D application window | One MVEP page says 3 months either side of the permit's start. Another, and VFS, say 2. | Advise 2 months, which satisfies both |
 | Number of public universities | Eurydice (March 2024) counts 10. Our inventory has 9. | Find the missing one in the ministry register |
 | Number of private universities | Eurydice counts 4. Our inventory has 1. | Same |
 
@@ -28,7 +29,6 @@ Published sources only: the project does not plan to write to authorities. Quest
 | 3 | Are employees exempt from the one-off HZZO payment? | HZZO pages; Compulsory Health Insurance Act |
 | 4 | From what date is that payment calculated for someone never insured in Croatia or the EU? | HZZO pages |
 | 5 | Can children of employed third-country nationals be insured through a parent? | HZZO pages; Act on health insurance of foreigners |
-| 6 | Is an OIB assigned automatically during residence registration? | Tax Administration pages |
 
 ### Settled
 

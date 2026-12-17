@@ -1,0 +1,90 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="Permits" intro="Three permits cover most researchers from outside the EU and EEA. Being an employee does not decide which one you get.">
+  <div class="scroll">
+    <table class="wide">
+      <thead><tr><th></th><th>Stay and work permit</th><th>Temporary stay for research</th><th>Temporary stay for study</th></tr></thead>
+      <tbody>
+        <tr>
+          <th>Based on</th>
+          <td>An employment contract <Src id="stay-and-work-researchers" /></td>
+          <td>A hosting agreement with the institution <Src id="residence-research-conditions" /></td>
+          <td>Enrolment at a university <Src id="student-permit-2026" /></td>
+        </tr>
+        <tr>
+          <th>Length</th>
+          <td>The contract's length, up to two years at a time</td>
+          <td>Up to one year, or two in mobility programmes</td>
+          <td>Up to one year, or the programme's length up to three years</td>
+        </tr>
+        <tr>
+          <th>Renew by</th>
+          <td>30 days before expiry</td>
+          <td>60 days before expiry <Src id="residence-renewal" /></td>
+          <td>60 days before expiry</td>
+        </tr>
+        <tr>
+          <th>Work</th>
+          <td>The job on the permit</td>
+          <td>No separate work permit needed <Src id="research-stay-no-work-permit" /></td>
+          <td>Up to 25 hours a week</td>
+        </tr>
+        <tr>
+          <th>Family</th>
+          <td>Depends on the article; see below</td>
+          <td>Can join, and may work <Src id="research-stay-no-work-permit" /></td>
+          <td>Not researched yet</td>
+        </tr>
+        <tr>
+          <th>When the work ends</th>
+          <td>Up to 3 or 6 months to find a new job <Src id="job-end-notice" /></td>
+          <td>Can apply for up to one year to look for work <Src id="residence-after-research" /></td>
+          <td>The same, after graduating</td>
+        </tr>
+        <tr>
+          <th>Cost at the police</th>
+          <td>EUR 115.46 <Src id="permit-filing" /></td>
+          <td>EUR 87.59 <Src id="residence-fees" /></td>
+          <td>EUR 87.59</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="article">Check the article on a stay and work permit</h2>
+  <p>
+    Stay and work permits are issued under different articles of the Aliens Act. Two matter here:
+  </p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th></th><th>Article 110, point 12</th><th>Article 97</th></tr></thead>
+      <tbody>
+        <tr><th>Meant for</th><td>Researchers in research posts <Src id="stay-and-work-researchers" /></td><td>Ordinary employment</td></tr>
+        <tr><th>Labour market test</th><td>No</td><td>Usually</td></tr>
+        <tr><th>Two-year wait for family</th><td>Should not apply <Src id="family-two-year-wait" /></td><td>Applies</td></tr>
+        <tr><th>Croatian exam from June 2027</th><td>Not named in the rule <Src id="croatian-language-requirement" /></td><td>Applies, with exceptions</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note">
+    <h3>Open question</h3>
+    <p>
+      The law places assistants in a group of their own, separate from scientific posts. No published
+      source we found says whether an assistant always counts as a researcher under Article 110.
+      Ask the institution which article it has used for similar posts.
+      <Src id="phd-post-classification" />
+    </p>
+  </div>
+
+  <h2>How hosting works</h2>
+  <p>
+    For the research route, the institution needs permission first. It either gets approval for each
+    researcher, or holds a five-year accreditation that lets it sign hosting agreements without one.
+    <Src id="hosting-agreement-as-contract" /> The science ministry publishes
+    <a href="https://mzom.gov.hr/istaknute-teme/znanost/ugoscavanje-istrazivaca-drzavljana-trecih-zemalja-u-republici-hrvatskoj/121">information on hosting</a>.
+  </p>
+  <p><a href={url("/before-you-accept/")}>Questions to ask the institution</a></p>
+</Page>
