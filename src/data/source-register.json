@@ -96,6 +96,38 @@
     "last_checked": "2026-12-17"
   },
   {
+    "id": "stay-and-work-researchers",
+    "topic": "Stay and work permit for employed researchers",
+    "applies_to": "Third-country nationals employed in research posts at scientific legal entities",
+    "authority": "Ministry of the Interior (MUP)",
+    "source_url": "https://slovozakona.hr/zakon/zakon-o-strancima/",
+    "legal_reference": "Aliens Act, Art. 110",
+    "procedure": "A stay and work permit can be issued without a labour market test to scientific researchers taking up scientific, scientific-teaching or other research posts in scientific legal entities.",
+    "documents": "Not yet researched; an employment contract is expected",
+    "fees": "Not yet researched",
+    "timing": "Not yet confirmed",
+    "exceptions": "Read as an excerpt of an unofficial consolidated text. MUP's English page on work does not mention this category. Confirm in the Official Gazette that a doctoral candidate's post (for example, assistant) is covered. Reported by the project owner as the route used for employed doctoral candidates.",
+    "evidence": "search-excerpt",
+    "confidence": "unresolved",
+    "last_checked": "2026-12-17"
+  },
+  {
+    "id": "research-stay-no-work-permit",
+    "topic": "Working on a research permit",
+    "applies_to": "Third-country nationals on temporary stay for research (Aliens Act Art. 74)",
+    "authority": "Ministry of the Interior (MUP)",
+    "source_url": "https://mup.gov.hr/aliens-281621/stay-and-work/281663",
+    "legal_reference": "Aliens Act, Arts. 74 and 89",
+    "procedure": "Holders, and their family members, may work without a separate stay and work permit or work registration certificate.",
+    "documents": "Hosting agreement for the underlying permit",
+    "fees": "None for work authorisation",
+    "timing": "While the research stay is valid",
+    "exceptions": "Does not settle which route an institution will choose for an employed doctoral candidate.",
+    "evidence": "page-read",
+    "confidence": "verified",
+    "last_checked": "2026-12-17"
+  },
+  {
     "id": "residence-family",
     "topic": "Family members of researchers",
     "applies_to": "Family of researchers on temporary stay",
@@ -154,7 +186,7 @@
     "documents": "On a multi-year permit, proof of enrolment by 31 October each year",
     "fees": "See residence-fees",
     "timing": "Up to one year, or the programme length up to three years. Work up to 25 hours a week.",
-    "exceptions": "Read in an unofficial reprint of NN 55/26, visible as far as Art. 62. Transitional provisions not read. Compare with the Official Gazette.",
+    "exceptions": "Read in an unofficial reprint of NN 55/26, visible as far as Art. 62. Transitional provisions not read. Compare with the Official Gazette. CONFLICT: MUP's English page on work still says 20 hours.",
     "evidence": "page-read",
     "confidence": "unresolved",
     "last_checked": "2026-12-17"

@@ -3,7 +3,7 @@
 ## Now: finish the research foundation
 
 - [ ] Settle the eight open questions in the [verification log](../research/verification-log.md)
-- [ ] Read the current Aliens Act, Arts. 60, 61, 74, 75, 150 and 178, in the Official Gazette
+- [ ] Read the current Aliens Act, Arts. 60, 61, 74, 75, 89, 110, 150 and 178, in the Official Gazette
 - [ ] Open the MZOM hosting pages, the accreditation list and the approved-requests spreadsheet
 - [ ] Confirm the institution inventory in the ministry register; add the missing universities
 - [ ] Add official website, doctoral route and hosting status for each institution
@@ -15,7 +15,7 @@
 
 A small release that answers one case well: **a non-EU researcher or doctoral candidate with an offer from a Croatian institution.**
 
-- [ ] Study or research permit: which applies to you
+- [ ] Study, research, or stay and work permit: which applies to you
 - [ ] What to ask your institution before you accept
 - [ ] Hosting agreements and applying for residence
 - [ ] First 72 hours and first 30 days

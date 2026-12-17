@@ -2,19 +2,21 @@
 
 Working research notes, last checked 17 December 2026. **Not yet suitable for publication as advice.** Each section links to its entry in the [source register](source-register.md), which records the source and its limits.
 
-## The question that decides everything: study or research?
+## The question that decides everything: which permit?
 
-A doctoral candidate from outside the EU may be enrolled at a university, employed by an institute, or both. That affects which residence purpose applies, and the consequences differ:
+A doctoral candidate from outside the EU may be enrolled at a university, employed by an institute, or both. Three routes exist, and the consequences differ:
 
-| | Study permit | Research permit |
-|---|---|---|
-| Basis | Enrolment | Hosting agreement with the institution |
-| Length | Up to one year, or the programme length up to three years ([source](source-register.md#student-permit-2026)) | One year or the length of the hosting agreement, up to two years in some programmes ([source](source-register.md#residence-research-conditions)) |
-| Work | Up to 25 hours a week | Research for the host; teaching there is allowed |
-| Counting towards long-term residence | Half the time counts ([source](source-register.md#long-term-residence-counting)) | Not confirmed |
-| Afterwards | Not yet researched | One year to find work or start a business, plus one more ([source](source-register.md#residence-after-research)) |
+| | Study permit | Research permit | Stay and work permit |
+|---|---|---|---|
+| Basis | Enrolment | Hosting agreement with the institution | Employment in a research post at a scientific institution, without a labour market test ([source](source-register.md#stay-and-work-researchers)) |
+| Length | Up to one year, or the programme length up to three years ([source](source-register.md#student-permit-2026)) | One year or the length of the hosting agreement, up to two years in some programmes ([source](source-register.md#residence-research-conditions)) | Not confirmed |
+| Work | Up to 25 hours a week | No separate work permit needed ([source](source-register.md#research-stay-no-work-permit)); teaching at the host is allowed | The permit covers the job |
+| Counting towards long-term residence | Half the time counts ([source](source-register.md#long-term-residence-counting)) | Not confirmed | Not confirmed |
+| Afterwards | Not yet researched | One year to find work or start a business, plus one more ([source](source-register.md#residence-after-research)) | Not yet researched |
 
-**Open:** whether an employed doctoral candidate qualifies as a "researcher" under Art. 3(33) of the Aliens Act, whether both routes are available, and who decides. Ask MUP and MZOM in writing. The route finder cannot be built before this is answered.
+An employed doctoral candidate may therefore hold a stay and work permit. Employment alone does not rule out the research permit, because its holders may also work.
+
+**Open:** whether a doctoral candidate's post falls under Art. 110, whether the candidate qualifies as a "researcher" under Art. 3(33), and which route institutions use in practice. Ask MUP and MZOM in writing. The route finder cannot be built before this is answered.
 
 ## Which institutions can host
 

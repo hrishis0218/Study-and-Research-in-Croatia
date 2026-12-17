@@ -10,6 +10,8 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 | [Registering an address after entry](#residence-address-registration) | unresolved | page-read | 2026-12-17 |
 | [Renewing temporary stay for research](#residence-renewal) | unresolved | page-read | 2026-12-17 |
 | [Staying after the research ends](#residence-after-research) | unresolved | page-read | 2026-12-17 |
+| [Stay and work permit for employed researchers](#stay-and-work-researchers) | unresolved | search-excerpt | 2026-12-17 |
+| [Working on a research permit](#research-stay-no-work-permit) | verified | page-read | 2026-12-17 |
 | [Family members of researchers](#residence-family) | unresolved | page-read | 2026-12-17 |
 | [Which institutions may host researchers](#hosting-approval-and-accreditation) | unresolved | search-excerpt | 2026-12-17 |
 | [Ministry list of approved hosting requests](#hosting-approved-list) | unresolved | search-excerpt | 2026-12-17 |
@@ -112,6 +114,36 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Timing:** One year, renewable for one more year, according to the portal
 - **Exceptions and open points:** Confirm against the current Act. Right to work during this period is not yet established.
 
+<a id="stay-and-work-researchers"></a>
+
+## Stay and work permit for employed researchers
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Third-country nationals employed in research posts at scientific legal entities
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://slovozakona.hr/zakon/zakon-o-strancima/>
+- **Legal reference:** Aliens Act, Art. 110
+- **Procedure:** A stay and work permit can be issued without a labour market test to scientific researchers taking up scientific, scientific-teaching or other research posts in scientific legal entities.
+- **Documents:** Not yet researched; an employment contract is expected
+- **Fees and amounts:** Not yet researched
+- **Timing:** Not yet confirmed
+- **Exceptions and open points:** Read as an excerpt of an unofficial consolidated text. MUP's English page on work does not mention this category. Confirm in the Official Gazette that a doctoral candidate's post (for example, assistant) is covered. Reported by the project owner as the route used for employed doctoral candidates.
+
+<a id="research-stay-no-work-permit"></a>
+
+## Working on a research permit
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Third-country nationals on temporary stay for research (Aliens Act Art. 74)
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://mup.gov.hr/aliens-281621/stay-and-work/281663>
+- **Legal reference:** Aliens Act, Arts. 74 and 89
+- **Procedure:** Holders, and their family members, may work without a separate stay and work permit or work registration certificate.
+- **Documents:** Hosting agreement for the underlying permit
+- **Fees and amounts:** None for work authorisation
+- **Timing:** While the research stay is valid
+- **Exceptions and open points:** Does not settle which route an institution will choose for an employed doctoral candidate.
+
 <a id="residence-family"></a>
 
 ## Family members of researchers
@@ -170,7 +202,7 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Documents:** On a multi-year permit, proof of enrolment by 31 October each year
 - **Fees and amounts:** See residence-fees
 - **Timing:** Up to one year, or the programme length up to three years. Work up to 25 hours a week.
-- **Exceptions and open points:** Read in an unofficial reprint of NN 55/26, visible as far as Art. 62. Transitional provisions not read. Compare with the Official Gazette.
+- **Exceptions and open points:** Read in an unofficial reprint of NN 55/26, visible as far as Art. 62. Transitional provisions not read. Compare with the Official Gazette. CONFLICT: MUP's English page on work still says 20 hours.
 
 <a id="long-term-residence-counting"></a>
 
