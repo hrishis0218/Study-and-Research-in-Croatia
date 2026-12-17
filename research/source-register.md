@@ -9,14 +9,15 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 | [Temporary stay fees when applying at a police station](#residence-fees) | verified | page-read | 2026-12-17 |
 | [Registering an address after entry](#residence-address-registration) | unresolved | page-read | 2026-12-17 |
 | [Renewing temporary stay for research](#residence-renewal) | unresolved | page-read | 2026-12-17 |
-| [Staying after the research ends](#residence-after-research) | unresolved | page-read | 2026-12-17 |
-| [Stay and work permit for employed researchers](#stay-and-work-researchers) | unresolved | search-excerpt | 2026-12-17 |
+| [Staying after the research ends](#residence-after-research) | unresolved | unofficial-law-text | 2026-12-17 |
+| [Stay and work permit for employed researchers](#stay-and-work-researchers) | unresolved | unofficial-law-text | 2026-12-17 |
+| [Croatian language proof for stay and work permits](#croatian-language-requirement) | unresolved | unofficial-law-text | 2026-12-17 |
 | [Working on a research permit](#research-stay-no-work-permit) | verified | page-read | 2026-12-17 |
 | [Family members of researchers](#residence-family) | unresolved | page-read | 2026-12-17 |
 | [Which institutions may host researchers](#hosting-approval-and-accreditation) | unresolved | search-excerpt | 2026-12-17 |
 | [Ministry list of approved hosting requests](#hosting-approved-list) | unresolved | search-excerpt | 2026-12-17 |
 | [Study permit length and working hours](#student-permit-2026) | unresolved | page-read | 2026-12-17 |
-| [How study time counts towards long-term residence](#long-term-residence-counting) | unresolved | page-read | 2026-12-17 |
+| [How study time counts towards long-term residence](#long-term-residence-counting) | unresolved | unofficial-law-text | 2026-12-17 |
 | [Compulsory health insurance for foreigners on temporary stay](#hzzo-registration) | verified | page-read | 2026-12-17 |
 | [One-off HZZO payment for an earlier period](#hzzo-one-off-payment) | verified | page-read | 2026-12-17 |
 | [Health insurance for children of employed third-country nationals](#hzzo-children) | unresolved | search-excerpt | 2026-12-17 |
@@ -32,12 +33,12 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Applies to:** Third-country nationals with a hosting agreement
 - **Authority:** Ministry of the Interior (MUP)
 - **Source:** <https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/researcher-croatia_en>
-- **Legal reference:** Aliens Act, NN 133/20, 114/22, 151/22, as cited by the portal
+- **Legal reference:** Aliens Act, Arts. 59 and 74
 - **Procedure:** Conclude a hosting agreement, then apply for temporary stay for the purpose of research.
 - **Documents:** Travel document copy; 30x35 mm photo; proof of means; criminal record proof on a first application; health insurance evidence; hosting agreement.
 - **Fees and amounts:** See residence-fees
 - **Timing:** Permit lasts one year, or the length of the hosting agreement if shorter. Up to two years under EU or multilateral mobility programmes.
-- **Exceptions and open points:** The portal page is dated 15 September 2025, so it predates the June 2026 amendment (NN 55/26). Recheck validity periods against the current Act.
+- **Exceptions and open points:** The portal page is dated 15 September 2025. An unofficial consolidated text (to NN 55/26) still gives one year, or two years in mobility programmes. It also mentions a simpler route for hosts with five-year accreditation. Confirm in the Official Gazette.
 
 <a id="residence-where-to-apply"></a>
 
@@ -77,12 +78,12 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Applies to:** Third-country nationals granted temporary stay
 - **Authority:** Ministry of the Interior (MUP)
 - **Source:** <https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-third-country-nationals/281661>
-- **Legal reference:** Possibly Aliens Act Art. 178; see exceptions
+- **Legal reference:** Aliens Act, Art. 178(1)
 - **Procedure:** Report the address of temporary residence to the police administration or station.
 - **Documents:** Not stated on the page
 - **Fees and amounts:** Not stated on the page
 - **Timing:** Within 3 days of entering Croatia. Failure to register within 30 days of being granted stay is a ground for withdrawal.
-- **Exceptions and open points:** CONFLICT: NN 55/26 changes a deadline in Art. 178(1) from 3 to 15 days. It is not yet confirmed which duty that paragraph covers. Until resolved, tell readers to follow the 3 days MUP publishes.
+- **Exceptions and open points:** CONFLICT: the consolidated text of Art. 178(1) gives temporary-stay holders 15 days from entry or a change of address. MUP and the EU portal say 3 days, which may refer to a separate short-stay registration. Until resolved, tell readers to follow the 3 days MUP publishes.
 
 <a id="residence-renewal"></a>
 
@@ -92,42 +93,57 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Applies to:** Researchers on temporary stay
 - **Authority:** Ministry of the Interior (MUP)
 - **Source:** <https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/researcher-croatia_en>
-- **Legal reference:** Aliens Act; article not yet identified
+- **Legal reference:** Aliens Act, Art. 62
 - **Procedure:** Apply at the police administration or station for the place of residence.
 - **Documents:** Not yet researched
 - **Fees and amounts:** Not yet researched
 - **Timing:** The portal says no later than 60 days before expiry. A timely applicant may stay until the decision becomes enforceable.
-- **Exceptions and open points:** Only found on the 2025 portal page. Confirm against the current Act before publishing.
+- **Exceptions and open points:** The unofficial consolidated text agrees with the 60 days. Stay and work permits have a different deadline; see stay-and-work-researchers. Confirm in the Official Gazette.
 
 <a id="residence-after-research"></a>
 
 ## Staying after the research ends
 
-- **Confidence:** unresolved (page-read, 2026-12-17)
+- **Confidence:** unresolved (unofficial-law-text, 2026-12-17)
 - **Applies to:** Researchers on temporary stay for research
 - **Authority:** Ministry of the Interior (MUP)
-- **Source:** <https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/researcher-croatia_en>
-- **Legal reference:** Aliens Act; probably Art. 74, not yet read
-- **Procedure:** Stay to look for work or start a business.
+- **Source:** <https://slovozakona.hr/zakon/zakon-o-strancima/>
+- **Legal reference:** Aliens Act, Art. 76
+- **Procedure:** Researchers and graduates of Croatian higher education can apply for temporary stay for other purposes to look for work or start a business.
 - **Documents:** Not yet researched
 - **Fees and amounts:** Not yet researched
-- **Timing:** One year, renewable for one more year, according to the portal
-- **Exceptions and open points:** Confirm against the current Act. Right to work during this period is not yet established.
+- **Timing:** Apply at least 60 days before the current permit expires. Up to one year, not extendable.
+- **Exceptions and open points:** CONFLICT: the EU portal (September 2025) says one further year is possible. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette. Not established: whether holders may work meanwhile, and whether holders of a stay and work permit can use this.
 
 <a id="stay-and-work-researchers"></a>
 
 ## Stay and work permit for employed researchers
 
-- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Confidence:** unresolved (unofficial-law-text, 2026-12-17)
 - **Applies to:** Third-country nationals employed in research posts at scientific legal entities
 - **Authority:** Ministry of the Interior (MUP)
 - **Source:** <https://slovozakona.hr/zakon/zakon-o-strancima/>
-- **Legal reference:** Aliens Act, Art. 110
+- **Legal reference:** Aliens Act, Arts. 91(12), 92, 103.a, 103.d, 110 point 12 and 111
 - **Procedure:** A stay and work permit can be issued without a labour market test to scientific researchers taking up scientific, scientific-teaching or other research posts in scientific legal entities.
-- **Documents:** Not yet researched; an employment contract is expected
+- **Documents:** Employment contract and proof of education, plus the general conditions. Proof of health insurance is not required when working under a contract with a Croatian employer (Art. 59(3)).
 - **Fees and amounts:** Not yet researched
-- **Timing:** Not yet confirmed
-- **Exceptions and open points:** Read as an excerpt of an unofficial consolidated text. MUP's English page on work does not mention this category. Confirm in the Official Gazette that a doctoral candidate's post (for example, assistant) is covered. Reported by the project owner as the route used for employed doctoral candidates.
+- **Timing:** For the length of the contract, up to two years. Apply to extend at least 30 days before expiry. If the job ends: up to 3 months to find another on a permit shorter than two years, up to 6 months on a longer one.
+- **Exceptions and open points:** Point 12 names scientific researchers in scientific, scientific-teaching or other research posts. It does not name doctoral candidates or assistants, so coverage depends on the post. Changing employer is generally possible after 6 months. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
+
+<a id="croatian-language-requirement"></a>
+
+## Croatian language proof for stay and work permits
+
+- **Confidence:** unresolved (unofficial-law-text, 2026-12-17)
+- **Applies to:** Holders of stay and work permits; exact scope not established
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://slovozakona.hr/zakon/zakon-o-strancima/>
+- **Legal reference:** Aliens Act, Arts. 92a and 93, inserted or changed by NN 55/26
+- **Procedure:** Missing proof of Croatian language is listed as a ground for refusing a permit.
+- **Documents:** Not yet researched
+- **Fees and amounts:** Not yet researched
+- **Timing:** Art. 92a(1), (4) and (6) take effect one year after NN 55/26 came into force, so in June 2027
+- **Exceptions and open points:** Art. 92a itself has not been read. Find out whether researchers under Art. 110 are covered. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
 
 <a id="research-stay-no-work-permit"></a>
 
@@ -152,12 +168,12 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Applies to:** Family of researchers on temporary stay
 - **Authority:** Ministry of the Interior (MUP)
 - **Source:** <https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/researcher-croatia_en>
-- **Legal reference:** Aliens Act; see also NN 55/26 Art. 12 (amending Art. 63(2))
+- **Legal reference:** Aliens Act, Arts. 63, 74 and 89
 - **Procedure:** Apply for temporary stay for family reunification.
 - **Documents:** Not yet researched
 - **Fees and amounts:** See residence-fees
 - **Timing:** Not yet researched
-- **Exceptions and open points:** The portal says holders may work without a separate permit. NN 55/26 requires two years of prior stay where the sponsor holds a work permit; whether any researcher is affected is not established, but someone employed on a stay-and-work permit may be.
+- **Exceptions and open points:** The portal says family permit holders may work without a separate permit; MUP confirms this for families of research permit holders. Art. 63(2) requires a sponsor on a stay and work permit under Art. 97 to have two years of prior stay. Whether that also covers Art. 110 permits is not settled, so do not tell employed researchers that they are exempt.
 
 <a id="hosting-approval-and-accreditation"></a>
 
@@ -208,16 +224,16 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 
 ## How study time counts towards long-term residence
 
-- **Confidence:** unresolved (page-read, 2026-12-17)
+- **Confidence:** unresolved (unofficial-law-text, 2026-12-17)
 - **Applies to:** Third-country nationals planning to stay long term
 - **Authority:** Croatian Parliament (Act); MUP (procedure)
-- **Source:** <https://www.zakon.hr/c/nn/956779/nn-55-2026-%2827.5.2026.%29%2C-zakon-o-izmjenama-i-dopunama-zakona-o-strancima>
-- **Legal reference:** NN 55/26, amending Aliens Act Art. 151(2)
-- **Procedure:** Long-term residence generally requires five years of continuous lawful stay.
+- **Source:** <https://slovozakona.hr/zakon/zakon-o-strancima/>
+- **Legal reference:** Aliens Act, Arts. 150-151
+- **Procedure:** Five years of continuous temporary stay immediately before applying.
 - **Documents:** Not yet researched
 - **Fees and amounts:** Not yet researched
-- **Timing:** Only half of the time on a study permit counts
-- **Exceptions and open points:** Whether time on a research permit counts in full is not confirmed. This could make the permit type matter a great deal for doctoral candidates.
+- **Timing:** Half of the time on a study permit counts. Absences may total up to 10 months, with none longer than 6 months.
+- **Exceptions and open points:** Neither research stay nor researchers' stay and work permits were seen in the list of excluded categories, which suggests that time counts in full, but this is an inference. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
 
 <a id="hzzo-registration"></a>
 
