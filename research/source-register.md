@@ -7,16 +7,17 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 | [Temporary stay for research: conditions](#residence-research-conditions) | unresolved | page-read | 2026-12-17 |
 | [Where to apply for temporary stay](#residence-where-to-apply) | verified | page-read | 2026-12-17 |
 | [Temporary stay fees when applying at a police station](#residence-fees) | verified | page-read | 2026-12-17 |
-| [Registering an address after entry](#residence-address-registration) | unresolved | page-read | 2026-12-17 |
+| [Registering an address after entry](#residence-address-registration) | verified | page-read | 2026-12-17 |
 | [Renewing temporary stay for research](#residence-renewal) | unresolved | page-read | 2026-12-17 |
 | [Staying after the research ends](#residence-after-research) | unresolved | unofficial-law-text | 2026-12-17 |
 | [Stay and work permit for employed researchers](#stay-and-work-researchers) | unresolved | unofficial-law-text | 2026-12-17 |
-| [Croatian language proof for stay and work permits](#croatian-language-requirement) | unresolved | unofficial-law-text | 2026-12-17 |
+| [Croatian language proof for stay and work permits](#croatian-language-requirement) | verified | page-read | 2026-12-17 |
 | [Working on a research permit](#research-stay-no-work-permit) | verified | page-read | 2026-12-17 |
 | [Family members of researchers](#residence-family) | unresolved | page-read | 2026-12-17 |
+| [Two-year wait before family reunification](#family-two-year-wait) | verified | page-read | 2026-12-17 |
 | [Which institutions may host researchers](#hosting-approval-and-accreditation) | unresolved | search-excerpt | 2026-12-17 |
 | [Ministry list of approved hosting requests](#hosting-approved-list) | unresolved | search-excerpt | 2026-12-17 |
-| [Study permit length and working hours](#student-permit-2026) | unresolved | page-read | 2026-12-17 |
+| [Study permit length and working hours](#student-permit-2026) | verified | page-read | 2026-12-17 |
 | [How study time counts towards long-term residence](#long-term-residence-counting) | unresolved | unofficial-law-text | 2026-12-17 |
 | [Compulsory health insurance for foreigners on temporary stay](#hzzo-registration) | verified | page-read | 2026-12-17 |
 | [One-off HZZO payment for an earlier period](#hzzo-one-off-payment) | verified | page-read | 2026-12-17 |
@@ -74,16 +75,16 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 
 ## Registering an address after entry
 
-- **Confidence:** unresolved (page-read, 2026-12-17)
+- **Confidence:** verified (page-read, 2026-12-17)
 - **Applies to:** Third-country nationals granted temporary stay
 - **Authority:** Ministry of the Interior (MUP)
-- **Source:** <https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-third-country-nationals/281661>
-- **Legal reference:** Aliens Act, Art. 178(1)
+- **Source:** <https://mup.gov.hr/stranci-281595/281595>
+- **Legal reference:** Aliens Act, Art. 178(1), as amended by NN 55/26 Art. 51
 - **Procedure:** Report the address of temporary residence to the police administration or station.
 - **Documents:** Not stated on the page
 - **Fees and amounts:** Not stated on the page
-- **Timing:** Within 3 days of entering Croatia. Failure to register within 30 days of being granted stay is a ground for withdrawal.
-- **Exceptions and open points:** CONFLICT: the consolidated text of Art. 178(1) gives temporary-stay holders 15 days from entry or a change of address. MUP and the EU portal say 3 days, which may refer to a separate short-stay registration. Until resolved, tell readers to follow the 3 days MUP publishes.
+- **Timing:** Within 15 days of entering Croatia or changing address. Where stay was granted through a consulate, registration is required within 30 days of approval, or within 6 months of the start of validity for those who need a type D visa.
+- **Exceptions and open points:** MUP's English page and the EU portal still say 3 days, which was the deadline before 4 June 2026. Registration of a short stay is a separate duty and has not been researched.
 
 <a id="residence-renewal"></a>
 
@@ -127,23 +128,23 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Procedure:** A stay and work permit can be issued without a labour market test to scientific researchers taking up scientific, scientific-teaching or other research posts in scientific legal entities.
 - **Documents:** Employment contract and proof of education, plus the general conditions. Proof of health insurance is not required when working under a contract with a Croatian employer (Art. 59(3)).
 - **Fees and amounts:** Not yet researched
-- **Timing:** For the length of the contract, up to two years. Apply to extend at least 30 days before expiry. If the job ends: up to 3 months to find another on a permit shorter than two years, up to 6 months on a longer one.
+- **Timing:** For the length of the contract, up to two years. Apply to extend at least 30 days before expiry. If the job ends: up to 3 months to find another on a permit shorter than two years, up to 6 months on a longer one. MUP says to notify the Employment Service (HZZ) within 5 days of the job ending, or the permit is revoked.
 - **Exceptions and open points:** Point 12 names scientific researchers in scientific, scientific-teaching or other research posts. It does not name doctoral candidates or assistants, so coverage depends on the post. Changing employer is generally possible after 6 months. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
 
 <a id="croatian-language-requirement"></a>
 
 ## Croatian language proof for stay and work permits
 
-- **Confidence:** unresolved (unofficial-law-text, 2026-12-17)
-- **Applies to:** Holders of stay and work permits; exact scope not established
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Holders of stay and work permits under Art. 97 (issued with a labour market test or Employment Service opinion) or Art. 110 point 32
 - **Authority:** Ministry of the Interior (MUP)
-- **Source:** <https://slovozakona.hr/zakon/zakon-o-strancima/>
-- **Legal reference:** Aliens Act, Arts. 92a and 93, inserted or changed by NN 55/26
-- **Procedure:** Missing proof of Croatian language is listed as a ground for refusing a permit.
-- **Documents:** Not yet researched
-- **Fees and amounts:** Not yet researched
-- **Timing:** Art. 92a(1), (4) and (6) take effect one year after NN 55/26 came into force, so in June 2027
-- **Exceptions and open points:** Art. 92a itself has not been read. Find out whether researchers under Art. 110 are covered. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
+- **Source:** <https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_55_692.html>
+- **Legal reference:** NN 55/26, Arts. 19, 20 and 70, adding Aliens Act Arts. 92a and 93(1) point 16
+- **Procedure:** After at least one year in Croatia on such a permit, pass an A1.1 exam in Croatian and the Latin script. Proof goes with a new or extension application.
+- **Documents:** Exam proof, or a course certificate at A1.1 or higher from an approved provider
+- **Fees and amounts:** The employer pays for the exam
+- **Timing:** From 4 June 2027
+- **Exceptions and open points:** Art. 110 point 12 (scientific researchers) is not named. Art. 92a(1) also says 'or extended', which could be read more widely, but Art. 92a(6) asks for proof only with Art. 97 and Art. 110 point 32 applications. Exempt: people who completed primary, secondary or higher education in Croatia, speakers of a South Slavic language, and seasonal workers. Does not cover the separate language exam for long-term residence.
 
 <a id="research-stay-no-work-permit"></a>
 
@@ -173,7 +174,22 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Documents:** Not yet researched
 - **Fees and amounts:** See residence-fees
 - **Timing:** Not yet researched
-- **Exceptions and open points:** The portal says family permit holders may work without a separate permit; MUP confirms this for families of research permit holders. Art. 63(2) requires a sponsor on a stay and work permit under Art. 97 to have two years of prior stay. Whether that also covers Art. 110 permits is not settled, so do not tell employed researchers that they are exempt.
+- **Exceptions and open points:** MUP confirms that families of research permit holders may work without a separate permit. For stay and work permit holders, see family-two-year-wait; their families' right to work has not been researched.
+
+<a id="family-two-year-wait"></a>
+
+## Two-year wait before family reunification
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Families of stay and work permit holders
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://mup.gov.hr/stranci-281595/281595>
+- **Legal reference:** Aliens Act, Art. 63(2)-(3), as amended by NN 55/26 Art. 12
+- **Procedure:** Where the sponsor's stay and work permit was issued with an Employment Service (HZZ) opinion, the sponsor needs two continuous years of temporary stay first. MUP says this does not apply to permits issued without that opinion.
+- **Documents:** Not yet researched
+- **Fees and amounts:** See residence-fees
+- **Timing:** Two years, where it applies
+- **Exceptions and open points:** Permits under Art. 110, which includes scientific researchers at point 12, are issued without an HZZ opinion, so researchers should fall outside the wait. MUP's examples are key personnel and EU Blue Card holders; it does not name researchers. Check that the permit was issued under Art. 110, not Art. 97. Minor children can also be exempt where both parents, or a single parent, hold a permit.
 
 <a id="hosting-approval-and-accreditation"></a>
 
@@ -209,16 +225,16 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 
 ## Study permit length and working hours
 
-- **Confidence:** unresolved (page-read, 2026-12-17)
+- **Confidence:** verified (page-read, 2026-12-17)
 - **Applies to:** Third-country students, including doctoral students on a study permit
 - **Authority:** Croatian Parliament (Act); MUP (procedure)
-- **Source:** <https://www.zakon.hr/c/nn/956779/nn-55-2026-%2827.5.2026.%29%2C-zakon-o-izmjenama-i-dopunama-zakona-o-strancima>
-- **Legal reference:** NN 55/26, amending Aliens Act Art. 73(2) and Art. 89
+- **Source:** <https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_55_692.html>
+- **Legal reference:** NN 55/26, Arts. 14 and 16, amending Aliens Act Arts. 73(2) and 89
 - **Procedure:** Permits can now cover the programme length instead of only one year.
 - **Documents:** On a multi-year permit, proof of enrolment by 31 October each year
 - **Fees and amounts:** See residence-fees
 - **Timing:** Up to one year, or the programme length up to three years. Work up to 25 hours a week.
-- **Exceptions and open points:** Read in an unofficial reprint of NN 55/26, visible as far as Art. 62. Transitional provisions not read. Compare with the Official Gazette. CONFLICT: MUP's English page on work still says 20 hours.
+- **Exceptions and open points:** MUP's Croatian page confirms 25 hours. Its English page still says 20, which is out of date.
 
 <a id="long-term-residence-counting"></a>
 
@@ -233,7 +249,7 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Documents:** Not yet researched
 - **Fees and amounts:** Not yet researched
 - **Timing:** Half of the time on a study permit counts. Absences may total up to 10 months, with none longer than 6 months.
-- **Exceptions and open points:** Neither research stay nor researchers' stay and work permits were seen in the list of excluded categories, which suggests that time counts in full, but this is an inference. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
+- **Exceptions and open points:** The half-count for study is confirmed in the Official Gazette (NN 55/26, Art. 45). Neither research stay nor researchers' stay and work permits were seen in the list of excluded categories, which suggests that time counts in full, but this is an inference from an unofficial consolidated text.
 
 <a id="hzzo-registration"></a>
 

@@ -11,7 +11,7 @@
 7. First-hand accounts from researchers
 8. Forums and informal sources, as leads only
 
-When two sources disagree, the higher one does not win automatically. Check the dates first: an official summary can be older than the law it describes. Record the conflict in the [verification log](../research/verification-log.md).
+When two sources disagree, the higher one does not win automatically. Check the dates first, and prefer the Croatian version of an official page, because English versions can lag behind: an official summary can be older than the law it describes. Record the conflict in the [verification log](../research/verification-log.md).
 
 ## Labels
 
