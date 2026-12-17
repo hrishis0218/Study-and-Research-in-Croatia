@@ -23,7 +23,7 @@ Published sources only: the project does not plan to write to authorities. Quest
 
 | # | Question | Where to look |
 |---|---|---|
-| 1 | Does a doctoral candidate's post count as a research post under Art. 110 point 12? | Act on Higher Education (NN 119/22), collective agreement, institution HR pages |
+| 1 | Does an assistant's post count as an "other research post" under Art. 110 point 12? NN 119/22 classes it as an associate post, not a scientific one. | Court decisions, institution HR pages, dated first-hand accounts |
 | 2 | What exactly is simpler for hosts with five-year accreditation? | Official Gazette, Art. 74(1); MZOM pages |
 | 3 | Are employees exempt from the one-off HZZO payment? | HZZO pages; Compulsory Health Insurance Act |
 | 4 | From what date is that payment calculated for someone never insured in Croatia or the EU? | HZZO pages |
@@ -32,6 +32,7 @@ Published sources only: the project does not plan to write to authorities. Quest
 
 ### Settled
 
+- Being an employee does not rule out the research permit. A hosting agreement can have the effect of an employment contract (NN 8/2023, Art. 11; official text still to be checked).
 - The two-year family wait does not apply to permits issued without an Employment Service opinion, according to MUP. Art. 110 permits are issued that way.
 - The Croatian language exam rule does not name researchers under Art. 110 point 12.
 - **Lesson:** MUP's English pages lag behind its Croatian pages. Check the Croatian version first.

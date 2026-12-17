@@ -11,6 +11,9 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 | [Renewing temporary stay for research](#residence-renewal) | unresolved | page-read | 2026-12-17 |
 | [Staying after the research ends](#residence-after-research) | unresolved | unofficial-law-text | 2026-12-17 |
 | [Stay and work permit for employed researchers](#stay-and-work-researchers) | unresolved | unofficial-law-text | 2026-12-17 |
+| [How the law classifies employed doctoral candidates](#phd-post-classification) | verified | page-read | 2026-12-17 |
+| [A hosting agreement can also be the employment contract](#hosting-agreement-as-contract) | unresolved | unofficial-law-text | 2026-12-17 |
+| [HRZZ accepts hosting agreements for foreign doctoral candidates](#hrzz-hosting-agreement-phd) | institution-specific | page-read | 2026-12-17 |
 | [Croatian language proof for stay and work permits](#croatian-language-requirement) | verified | page-read | 2026-12-17 |
 | [Working on a research permit](#research-stay-no-work-permit) | verified | page-read | 2026-12-17 |
 | [Family members of researchers](#residence-family) | unresolved | page-read | 2026-12-17 |
@@ -127,9 +130,54 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Legal reference:** Aliens Act, Arts. 91(12), 92, 103.a, 103.d, 110 point 12 and 111
 - **Procedure:** A stay and work permit can be issued without a labour market test to scientific researchers taking up scientific, scientific-teaching or other research posts in scientific legal entities.
 - **Documents:** Employment contract and proof of education, plus the general conditions. Proof of health insurance is not required when working under a contract with a Croatian employer (Art. 59(3)).
-- **Fees and amounts:** Not yet researched
+- **Fees and amounts:** EURAXESS Croatia gives EUR 74.32 plus EUR 31.85 and EUR 9.29 for the card. The page is undated; confirm with MUP.
 - **Timing:** For the length of the contract, up to two years. Apply to extend at least 30 days before expiry. If the job ends: up to 3 months to find another on a permit shorter than two years, up to 6 months on a longer one. MUP says to notify the Employment Service (HZZ) within 5 days of the job ending, or the permit is revoked.
-- **Exceptions and open points:** Point 12 names scientific researchers in scientific, scientific-teaching or other research posts. It does not name doctoral candidates or assistants, so coverage depends on the post. Changing employer is generally possible after 6 months. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
+- **Exceptions and open points:** Point 12 names scientific researchers in scientific, scientific-teaching or other research posts. It does not name doctoral candidates or assistants, so coverage depends on the post. See phd-post-classification. EURAXESS Croatia also lists researchers in research posts as exempt from the labour market test. Changing employer is generally possible after 6 months. Read in an unofficial consolidated text (to NN 55/26). Confirm in the Official Gazette.
+
+<a id="phd-post-classification"></a>
+
+## How the law classifies employed doctoral candidates
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Doctoral candidates employed as assistants (asistent)
+- **Authority:** Ministry of Science, Education and Youth (MZOM)
+- **Source:** <https://mzom.gov.hr/UserDocsImages//dokumenti/StrucnaTijela//Zakon-o-visokom-obrazovanju-i-znanstvenoj-djelatnosti-NN-br-119-22.pdf>
+- **Legal reference:** Act on Higher Education and Scientific Activity, NN 119/22, Arts. 37, 38, 44 and 45
+- **Procedure:** Assistants hold associate posts (suradnička radna mjesta), a separate group from scientific posts (znanstvena) and scientific-teaching posts (znanstveno-nastavna). Assistants take part in teaching and research, and have both the right and the duty to enrol in doctoral study at the employer's expense.
+- **Documents:** Fixed-term employment contract
+- **Fees and amounts:** Doctoral study is paid for by the university or institute
+- **Timing:** Fixed-term contract of six years at a higher education institution or five years at a research institute
+- **Exceptions and open points:** Art. 110 point 12 of the Aliens Act covers scientific, scientific-teaching 'or other research posts'. Associate posts are not named, so an assistant would have to qualify under 'other research posts'. No published source found settles this. The duty to enrol does not apply to assistants in the arts or at polytechnics. Check for later amendments to NN 119/22.
+
+<a id="hosting-agreement-as-contract"></a>
+
+## A hosting agreement can also be the employment contract
+
+- **Confidence:** unresolved (unofficial-law-text, 2026-12-17)
+- **Applies to:** Third-country researchers and their host institutions
+- **Authority:** Ministry of Science, Education and Youth (MZOM)
+- **Source:** <https://www.zakon.hr/c/podzakonski-propis/55753/nn-8-2023-%2820.1.2023.%29%2C-pravilnik-o-postupku-i-uvjetima-ugoscavanja-istrazivaca-drzavljana-trecih-zemalja>
+- **Legal reference:** Ordinance on hosting third-country researchers, NN 8/2023, Arts. 4-6, 10 and 11
+- **Procedure:** A hosting agreement has the effect of an employment contract if it contains everything the Labour Act requires of one. Accredited institutions can sign hosting agreements without a separate approval for each researcher.
+- **Documents:** Hosting agreement in four copies, stating the research, obligations, dates and any planned EU mobility
+- **Fees and amounts:** Not yet researched
+- **Timing:** Without accreditation: an expert opinion within 30 days, then a ministry decision within 15 days. Approval covers projects of at least three months.
+- **Exceptions and open points:** The ordinance does not define 'researcher' or mention doctoral candidates. Read in an unofficial reprint; confirm in the Official Gazette.
+
+<a id="hrzz-hosting-agreement-phd"></a>
+
+## HRZZ accepts hosting agreements for foreign doctoral candidates
+
+- **Confidence:** institution-specific (page-read, 2026-12-17)
+- **Applies to:** Doctoral candidates hired on HRZZ projects
+- **Authority:** Croatian Science Foundation (HRZZ)
+- **Source:** <https://hrzz.hr/wp-content/uploads/2020/04/Upute_Zapo%C5%A1ljavanje-mladih-istra%C5%BEiva%C4%8Da-na-HRZZ-projekte_FINAL.pdf>
+- **Legal reference:** HRZZ guidance on hiring young researchers (around 2020)
+- **Procedure:** HRZZ asks for the signed employment contract, and accepts a hosting agreement instead when a foreigner is hired. Doctoral candidates are hired as assistants.
+- **Documents:** Proof of doctoral enrolment, or a signed declaration that the candidate will enrol
+- **Fees and amounts:** None stated
+- **Timing:** Contract for the length of the project
+- **Exceptions and open points:** Dated guidance for particular calls, issued before NN 119/22 and the current Aliens Act. It shows the research route has been used for doctoral hires, not that it is open in every case today.
 
 <a id="croatian-language-requirement"></a>
 

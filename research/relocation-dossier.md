@@ -18,11 +18,23 @@ A doctoral candidate from outside the EU may be enrolled at a university, employ
 
 Parts of this table come from an unofficial consolidated text of the Aliens Act. Each source entry shows what still needs confirming in the Official Gazette.
 
-Employment alone does not decide the route. An employed candidate may hold a stay and work permit, but a research permit holder may also work. The institution's choice between a hosting agreement and an employment contract alone appears to matter most.
+### Being an employee does not decide the route
 
-**Check which article the permit was issued under.** The [Croatian language exam](source-register.md#croatian-language-requirement) from June 2027 and the [two-year family wait](source-register.md#family-two-year-wait) are aimed at Art. 97 permits. A doctoral candidate whose post is treated as ordinary employment under Art. 97, not as a research post under Art. 110, would face both.
+Employed doctoral candidates are normally hired as assistants (*asistent*), on a fixed-term contract of six years at a university or five at an institute ([source](source-register.md#phd-post-classification)). They are employees, but that is compatible with either permit:
 
-**Open:** whether a given doctoral post counts as a research post under Art. 110 point 12.
+- **Stay and work permit.** The institution hires on an ordinary employment contract.
+- **Research permit.** The institution signs a hosting agreement, which can itself count as the employment contract ([source](source-register.md#hosting-agreement-as-contract)). HRZZ has accepted hosting agreements for foreign doctoral hires ([source](source-register.md#hrzz-hosting-agreement-phd)).
+
+### Check which article the permit was issued under
+
+The [Croatian language exam](source-register.md#croatian-language-requirement) from June 2027 and the [two-year family wait](source-register.md#family-two-year-wait) are aimed at Art. 97 permits. Art. 110 point 12 covers "scientific, scientific-teaching or other research posts". Assistants hold *associate* posts, a separate legal group, so they qualify only if their post counts as an "other research post". No published source we found settles that. A candidate processed under Art. 97 would face both rules.
+
+### What to ask the institution before accepting
+
+1. Will you give me a hosting agreement, an employment contract, or both?
+2. Are you accredited to host third-country researchers?
+3. Which permit have your recent non-EU doctoral candidates held, and under which article of the Aliens Act?
+4. Who prepares and submits the application, and how long has it taken recently?
 
 ## Which institutions can host
 
