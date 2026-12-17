@@ -9,7 +9,7 @@ const load = (p) => JSON.parse(readFileSync(at(p), "utf8"));
 
 const STALE_DAYS = 180;
 const CONFIDENCE = ["verified", "institution-specific", "unresolved"];
-const EVIDENCE = ["page-read", "search-excerpt"];
+const EVIDENCE = ["page-read", "unofficial-law-text", "search-excerpt"];
 const TYPES = [
   "public-university",
   "private-university",

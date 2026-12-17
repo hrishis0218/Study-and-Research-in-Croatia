@@ -19,7 +19,7 @@ When two sources disagree, the higher one does not win automatically. Check the 
 |---|---|
 | `verified` | A current primary source was read in full and supports the statement |
 | `institution-specific` | True for a named university or employer only |
-| `unresolved` | Incomplete, conflicting, outdated or read only as an excerpt |
+| `unresolved` | Incomplete, conflicting, outdated, or read only as an excerpt or in an unofficial text |
 
 Community experience is always dated, labelled, and kept apart from official rules.
 
@@ -27,7 +27,7 @@ Community experience is always dated, labelled, and kept apart from official rul
 
 - Every statement on immigration, tax, employment, health insurance or money links to a source.
 - Nothing marked `unresolved` is presented as fact. It is left out, or shown as an open question.
-- A person, not only an AI tool, has opened each source.
+- A person, not only an AI tool, has opened each source. Anyone may check a page, but at least one named reviewer signs it off with a date.
 - The page shows its last-checked date.
 - Fees and deadlines have been checked within the past 180 days. The data check warns when they have not.
 
