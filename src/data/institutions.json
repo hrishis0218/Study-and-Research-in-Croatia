@@ -1,0 +1,614 @@
+[
+  {
+    "id": "university-of-zagreb",
+    "name_hr": "Sveučilište u Zagrebu",
+    "name_en": "University of Zagreb",
+    "city": "Zagreb",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "university-of-rijeka",
+    "name_hr": "Sveučilište u Rijeci",
+    "name_en": "University of Rijeka",
+    "city": "Rijeka",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "university-of-split",
+    "name_hr": "Sveučilište u Splitu",
+    "name_en": "University of Split",
+    "city": "Split",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "josip-juraj-strossmayer-university-of-osijek",
+    "name_hr": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "name_en": "Josip Juraj Strossmayer University of Osijek",
+    "city": "Osijek",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "university-of-zadar",
+    "name_hr": "Sveučilište u Zadru",
+    "name_en": "University of Zadar",
+    "city": "Zadar",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "university-of-dubrovnik",
+    "name_hr": "Sveučilište u Dubrovniku",
+    "name_en": "University of Dubrovnik",
+    "city": "Dubrovnik",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "juraj-dobrila-university-of-pula",
+    "name_hr": "Sveučilište Jurja Dobrile u Puli",
+    "name_en": "Juraj Dobrila University of Pula",
+    "city": "Pula",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "university-north",
+    "name_hr": "Sveučilište Sjever",
+    "name_en": "University North",
+    "city": "Koprivnica",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "university-of-slavonski-brod",
+    "name_hr": "Sveučilište u Slavonskom Brodu",
+    "name_en": "University of Slavonski Brod",
+    "city": "Slavonski Brod",
+    "type": "public-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.unirank.org/hr/public/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "ruder-boskovic-institute",
+    "name_hr": "Institut Ruđer Bošković",
+    "name_en": "Ruđer Bošković Institute",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-physics",
+    "name_hr": "Institut za fiziku",
+    "name_en": "Institute of Physics",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-oceanography-and-fisheries",
+    "name_hr": "Institut za oceanografiju i ribarstvo",
+    "name_en": "Institute of Oceanography and Fisheries",
+    "city": "Split",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "croatian-geological-survey",
+    "name_hr": "Hrvatski geološki institut",
+    "name_en": "Croatian Geological Survey",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": "The AZVO page gives no city; Zagreb comes from an AZVO self-evaluation document."
+  },
+  {
+    "id": "institute-for-medical-research-and-occupational-health",
+    "name_hr": "Institut za medicinska istraživanja i medicinu rada",
+    "name_en": "Institute for Medical Research and Occupational Health",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "croatian-veterinary-institute",
+    "name_hr": "Hrvatski veterinarski institut",
+    "name_en": "Croatian Veterinary Institute",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-for-anthropological-research",
+    "name_hr": "Institut za antropologiju",
+    "name_en": "Institute for Anthropological Research",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "croatian-forest-research-institute",
+    "name_hr": "Hrvatski šumarski institut",
+    "name_en": "Croatian Forest Research Institute",
+    "city": "Jastrebarsko",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "agricultural-institute-osijek",
+    "name_hr": "Poljoprivredni institut Osijek",
+    "name_en": "Agricultural Institute Osijek",
+    "city": "Osijek",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-agriculture-and-tourism",
+    "name_hr": "Institut za poljoprivredu i turizam",
+    "name_en": "Institute of Agriculture and Tourism",
+    "city": "Poreč",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-for-adriatic-crops-and-karst-reclamation",
+    "name_hr": "Institut za jadranske kulture i melioraciju krša",
+    "name_en": "Institute for Adriatic Crops and Karst Reclamation",
+    "city": "Split",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-economics-zagreb",
+    "name_hr": "Ekonomski institut, Zagreb",
+    "name_en": "Institute of Economics, Zagreb",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-for-development-and-international-relations",
+    "name_hr": "Institut za međunarodne odnose",
+    "name_en": "Institute for Development and International Relations",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-for-migration-and-ethnic-studies",
+    "name_hr": "Institut za migracije i narodnosti",
+    "name_en": "Institute for Migration and Ethnic Studies",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-for-social-research",
+    "name_hr": "Institut za društvena istraživanja",
+    "name_en": "Institute for Social Research",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-for-tourism",
+    "name_hr": "Institut za turizam",
+    "name_en": "Institute for Tourism",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-public-finance",
+    "name_hr": "Institut za javne financije",
+    "name_en": "Institute of Public Finance",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-social-sciences-ivo-pilar",
+    "name_hr": "Institut društvenih znanosti Ivo Pilar",
+    "name_en": "Institute of Social Sciences Ivo Pilar",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "croatian-institute-of-history",
+    "name_hr": "Hrvatski institut za povijest",
+    "name_en": "Croatian Institute of History",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-art-history",
+    "name_hr": "Institut za povijest umjetnosti",
+    "name_en": "Institute of Art History",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "old-church-slavonic-institute",
+    "name_hr": "Staroslavenski institut",
+    "name_en": "Old Church Slavonic Institute",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-ethnology-and-folklore-research",
+    "name_hr": "Institut za etnologiju i folkloristiku",
+    "name_en": "Institute of Ethnology and Folklore Research",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-philosophy",
+    "name_hr": "Institut za filozofiju",
+    "name_en": "Institute of Philosophy",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-of-archaeology",
+    "name_hr": "Institut za arheologiju",
+    "name_en": "Institute of Archaeology",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "institute-for-the-croatian-language",
+    "name_hr": "Institut za hrvatski jezik",
+    "name_en": "Institute for the Croatian Language",
+    "city": "Zagreb",
+    "type": "public-research-institute",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://azvo.hr/reakreditacija-javnih-znanstvenih-instituta-2018/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": "Listed by AZVO in 2018 as 'Institut za hrvatski jezik i jezikoslovlje'; reportedly renamed in 2023. Confirm."
+  },
+  {
+    "id": "catholic-university-of-croatia",
+    "name_hr": "Hrvatsko katoličko sveučilište",
+    "name_en": "Catholic University of Croatia",
+    "city": "Zagreb",
+    "type": "private-university",
+    "roles": [
+      "degree-awarding"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": "https://www.standyou.com/universities/croatia/",
+    "status": "listed",
+    "last_checked": "2026-12-17",
+    "notes": "Found on a commercial listing only. Confirm in the ministry register."
+  },
+  {
+    "id": "mediterranean-institute-for-life-sciences",
+    "name_hr": null,
+    "name_en": "Mediterranean Institute for Life Sciences",
+    "city": "Split",
+    "type": "other-research-organisation",
+    "roles": [
+      "research-employer"
+    ],
+    "website": null,
+    "doctoral_route": null,
+    "hosting_accreditation": null,
+    "source_url": null,
+    "status": "lead",
+    "last_checked": null,
+    "notes": "From the project brief; not yet checked against any source."
+  }
+]
