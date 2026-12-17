@@ -4,8 +4,8 @@ The website build starts after the permit research is settled.
 
 ## Now: finish the research foundation
 
-- [ ] Settle the eight open questions in the [verification log](../research/verification-log.md)
-- [ ] Confirm the Aliens Act findings in the Official Gazette, and read Art. 92a
+- [ ] Settle the six open questions in the [verification log](../research/verification-log.md)
+- [ ] Confirm the remaining Aliens Act findings in the Official Gazette
 - [ ] Open the MZOM hosting pages, the accreditation list and the approved-requests spreadsheet
 - [ ] Confirm the institution inventory in the ministry register; add the missing universities
 - [ ] Add official website, doctoral route and hosting status for each institution

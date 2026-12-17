@@ -12,15 +12,17 @@ A doctoral candidate from outside the EU may be enrolled at a university, employ
 | Length | Up to one year, or the programme length up to three years ([source](source-register.md#student-permit-2026)) | Up to one year, or two in mobility programmes ([source](source-register.md#residence-research-conditions)) | Length of the contract, up to two years |
 | Apply to renew | 60 days before expiry | 60 days before expiry ([source](source-register.md#residence-renewal)) | 30 days before expiry |
 | Work | Up to 25 hours a week | No separate work permit needed ([source](source-register.md#research-stay-no-work-permit)) | The permit covers the job |
-| Family | Not yet researched | Can join, and may work ([source](source-register.md#residence-family)) | A two-year wait may apply; not settled |
-| When it ends | Can apply for up to one year to look for work, after graduating | Can apply for up to one year to look for work ([source](source-register.md#residence-after-research)) | 3 to 6 months to find another job |
+| Family | Not yet researched | Can join, and may work ([source](source-register.md#residence-family)) | Can join. The two-year wait should not apply to Art. 110 permits ([source](source-register.md#family-two-year-wait)) |
+| When it ends | Can apply for up to one year to look for work, after graduating | Can apply for up to one year to look for work ([source](source-register.md#residence-after-research)) | 3 to 6 months to find another job; notify HZZ within 5 days |
 | Counting towards long-term residence | Half the time ([source](source-register.md#long-term-residence-counting)) | Probably in full | Probably in full |
 
-Most of this table comes from an unofficial consolidated text of the Aliens Act and must be confirmed in the Official Gazette.
+Parts of this table come from an unofficial consolidated text of the Aliens Act. Each source entry shows what still needs confirming in the Official Gazette.
 
 Employment alone does not decide the route. An employed candidate may hold a stay and work permit, but a research permit holder may also work. The institution's choice between a hosting agreement and an employment contract alone appears to matter most.
 
-**Open:** whether a given doctoral post counts as a research post under Art. 110 point 12; whether the two-year family wait reaches Art. 110 permits; and whether the [new Croatian language rule](source-register.md#croatian-language-requirement) will apply to researchers from June 2027.
+**Check which article the permit was issued under.** The [Croatian language exam](source-register.md#croatian-language-requirement) from June 2027 and the [two-year family wait](source-register.md#family-two-year-wait) are aimed at Art. 97 permits. A doctoral candidate whose post is treated as ordinary employment under Art. 97, not as a research post under Art. 110, would face both.
+
+**Open:** whether a given doctoral post counts as a research post under Art. 110 point 12.
 
 ## Which institutions can host
 
@@ -32,7 +34,7 @@ Practical question for a candidate to ask before accepting an offer: "Do you hol
 
 - Researchers with a hosting agreement may apply at a police station in Croatia even if they needed a visa to enter. Most other visa-required applicants must use a consulate ([source](source-register.md#residence-where-to-apply)).
 - Fees at a police station total EUR 87.59, or EUR 115.47 with an accelerated card ([source](source-register.md#residence-fees)).
-- MUP says to register an address within 3 days of entry. The Act itself appears to allow 15 days; follow the shorter deadline until this is settled ([source](source-register.md#residence-address-registration)).
+- Register an address within 15 days of entry. Some official English pages still show the old 3-day deadline ([source](source-register.md#residence-address-registration)).
 
 ## Health insurance and the "retroactive payment"
 
