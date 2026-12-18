@@ -1,0 +1,57 @@
+---
+import Page from "../layouts/Page.astro";
+
+const groups = [
+  ["Offices and papers", [
+    ["boravište", "BO-ra-vish-teh", "registered temporary address"],
+    ["privremeni boravak", "PREE-vre-meh-nee BO-ra-vak", "temporary stay"],
+    ["dozvola za boravak i rad", "DOZ-vo-la za BO-ra-vak ee rad", "stay and work permit"],
+    ["ugovor o radu", "OO-go-vor o RA-doo", "employment contract"],
+    ["ugovor o gostovanju", "OO-go-vor o gos-to-VA-nyoo", "hosting agreement"],
+    ["ugovor o najmu", "OO-go-vor o NIGH-moo", "tenancy agreement"],
+    ["OIB", "O-ee-beh", "personal identification number"],
+    ["porezna uprava", "PO-rez-na OO-pra-va", "tax administration"],
+    ["policijska postaja", "po-LEE-tsee-ska PO-sta-ya", "police station"],
+    ["zahtjev", "ZAH-tyev", "application or request"],
+    ["potvrda", "POT-vr-da", "certificate or confirmation"],
+  ]],
+  ["At work", [
+    ["asistent", "a-SEES-tent", "assistant, the usual PhD post"],
+    ["viši asistent", "VEE-shee a-SEES-tent", "senior assistant, the usual postdoc post"],
+    ["bruto / neto plaća", "BROO-to / NEH-to PLA-cha", "gross / net pay"],
+    ["godišnji odmor", "GO-dish-nyee OD-mor", "annual leave"],
+    ["bolovanje", "bo-lo-VA-nyeh", "sick leave"],
+    ["natječaj", "NAT-yeh-chai", "public call or competition"],
+  ]],
+  ["Every day", [
+    ["Dobar dan", "DO-bar dan", "good day, hello"],
+    ["Hvala", "HVA-la", "thank you"],
+    ["Molim", "MO-leem", "please; you're welcome"],
+    ["Oprostite", "o-PROS-tee-teh", "excuse me, sorry"],
+    ["Govorite li engleski?", "go-VO-ree-teh lee EN-gles-kee", "do you speak English?"],
+    ["Koliko košta?", "ko-LEE-ko KOSH-ta", "how much is it?"],
+    ["Račun, molim", "RA-choon, MO-leem", "the bill, please"],
+    ["ljekarna", "LYEH-kar-na", "pharmacy"],
+  ]],
+  ["Numbers", [
+    ["jedan, dva, tri", "YEH-dan, dva, tree", "1, 2, 3"],
+    ["četiri, pet, šest", "CHEH-tee-ree, pet, shest", "4, 5, 6"],
+    ["sedam, osam, devet, deset", "SEH-dam, O-sam, DEH-vet, DEH-set", "7, 8, 9, 10"],
+    ["dvadeset", "DVA-deh-set", "20"],
+    ["sto", "sto", "100"],
+  ]],
+] as const;
+---
+<Page title="Croatian words" intro="The words you will meet on forms, in contracts and in shops. Pronunciation is approximate; capitals show the stress.">
+  {groups.map(([title, words]) => (
+    <>
+      <h2>{title}</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Croatian</th><th>Sounds like</th><th>Meaning</th></tr></thead>
+          <tbody>{words.map(([hr, say, en]) => <tr><th lang="hr">{hr}</th><td>{say}</td><td>{en}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </>
+  ))}
+</Page>

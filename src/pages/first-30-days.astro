@@ -1,0 +1,49 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="First 30 days" intro="Do these roughly in order. The address comes first, because most other offices ask for it.">
+  <ol class="trail">
+    <li>
+      <h3>See your host institution</h3>
+      <p>Ask HR which forms they need, who will go with you to the police, and which steps they have already done for you.</p>
+    </li>
+    <li>
+      <h3>Register your address</h3>
+      <dl class="facts"><div><dt>Where:</dt><dd>police station for your area</dd></div><div><dt>Deadline:</dt><dd>15 days from entry</dd></div></dl>
+      <p>Bring your passport, permit decision or visa, and written tenancy agreement. Report any later move within 15 days too. <Src id="residence-address-registration" /> <Src id="tenancy-agreement" /></p>
+    </li>
+    <li>
+      <h3>Give your fingerprints and photo for the residence card</h3>
+      <dl class="facts"><div><dt>Where:</dt><dd>the same police administration</dd></div><div><dt>Deadline:</dt><dd>30 days from the start of a visa D</dd></div></dl>
+      <p>The card costs EUR 31.85 plus EUR 9.29, or EUR 59.73 plus EUR 9.29 for faster processing. <Src id="residence-fees" /> Check the dates and permit type when you collect it.</p>
+    </li>
+    <li>
+      <h3>Get your OIB</h3>
+      <dl class="facts"><div><dt>Where:</dt><dd>police when registering residence, otherwise the tax office</dd></div></dl>
+      <p>Bring the application form, your passport and a copy. You can send a proxy, but a power of attorney must be in Croatian or translated. <Src id="oib-foreigners" /> Ask your institution first, in case you already have one.</p>
+    </li>
+    <li>
+      <h3>Open a bank account</h3>
+      <p>Take your passport, OIB and contract. If a bank refuses an ordinary account, ask for a basic account (<em>osnovni račun</em>): anyone legally resident in the EU has the right to one. <Src id="basic-bank-account" /></p>
+    </li>
+    <li>
+      <h3>Give payroll your details</h3>
+      <p>They need your OIB and bank account. Ask for the tax card (<em>porezna kartica</em>) to be set up so that your personal allowance is used, and ask for the date of the first payment.</p>
+    </li>
+    <li>
+      <h3>Confirm your health insurance and choose a doctor</h3>
+      <p>Ask HR for confirmation that you are registered with HZZO. Then choose a family doctor and a dentist. A doctor with a full list can refuse, so try several. <Src id="choosing-gp" /></p>
+    </li>
+    <li>
+      <h3>Put your deadlines in a calendar</h3>
+      <p>Note your permit's expiry date and the renewal deadline, which is 30 or 60 days earlier. <a href={url("/permits/")}>Check which applies</a></p>
+    </li>
+  </ol>
+
+  <div class="note">
+    <h2>In an emergency</h2>
+    <p>Call <strong>112</strong> for any emergency, or <strong>194</strong> for an ambulance.</p>
+  </div>
+</Page>

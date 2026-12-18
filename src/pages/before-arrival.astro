@@ -1,0 +1,75 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="Before arrival" intro="Degree recognition, the permit and the visa each take weeks or months. Start the documents first, because everything else depends on them.">
+  <h2 id="documents">Documents to collect</h2>
+  <ul>
+    <li>Passport. It must stay valid at least three months longer than the permit. <Src id="residence-where-to-apply" /></li>
+    <li>Diplomas and transcripts for all your degrees</li>
+    <li>Criminal record statement from your home country, and from any country where you lived for more than a year before arriving. It must be legalised for a first permit. <Src id="residence-research-conditions" /></li>
+    <li>Employment contract or hosting agreement</li>
+    <li>Proof of health insurance and means of support, where the permit requires them</li>
+    <li>Photos: 30x35 mm for the permit <Src id="permit-filing" /> and 35x45 mm for the visa <Src id="visa-d" /></li>
+    <li>Marriage and birth certificates, if your family is coming</li>
+  </ul>
+  <p>
+    <strong>Apostille or legalisation</strong> proves that a public document is genuine. It is
+    arranged in the country that issued the document, usually before translation. Ask each Croatian
+    office which documents need it and whether the translation must be done by a Croatian court
+    interpreter.
+  </p>
+
+  <h2 id="degree">Degree recognition</h2>
+  <p>There are two procedures, and PhD candidates may need both.</p>
+  <div class="scroll">
+    <table class="wide">
+      <thead><tr><th></th><th>To be employed</th><th>To enrol in a PhD</th></tr></thead>
+      <tbody>
+        <tr><th>Who decides</th><td>AZVO, the national agency <Src id="degree-assessment" /></td><td>Your university; details here are for Zagreb <Src id="academic-recognition" /></td></tr>
+        <tr><th>Cost</th><td>EUR 60 plus bank charges</td><td>EUR 60</td></tr>
+        <tr><th>Time</th><td>Not published</td><td>Within two months of a complete application</td></tr>
+        <tr><th>Translation</th><td>Not needed for documents in English</td><td>Ask the university</td></tr>
+        <tr><th>How</th><td>By post to AZVO in Zagreb</td><td>By post or at the university's reception</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="visa">Visas</h2>
+  <p>
+    Check your nationality in the
+    <a href="https://mvep.gov.hr/services-for-citizens/consular-information-22802/visas-22807/visa-requirements-overview-22879/22879">foreign ministry's overview</a>.
+  </p>
+  <h3>If you need a visa to enter</h3>
+  <p>There are two possible orders. Your institution and permit decide which one fits.</p>
+  <ul>
+    <li><strong>Permit first.</strong> The permit is granted while you are abroad. You then apply for a long-stay visa (visa D) to enter. Apply within two months of the permit's start date.</li>
+    <li><strong>Visa first.</strong> Students, and researchers with a hosting agreement, can apply for a visa D, enter, and then apply for temporary stay at a police station. Apply at least 15 days before travel, and no earlier than six months before.</li>
+  </ul>
+  <p>
+    Visa D costs EUR 93, plus a service fee at a VFS Global centre. You apply in person. Go to the
+    police within 30 days of the visa's start. <Src id="visa-d" />
+  </p>
+  <h3>If you can enter without a visa</h3>
+  <p>
+    You may also apply for the permit at a police station in Croatia. <Src id="residence-where-to-apply" />
+    Entering without a visa does not give you the right to start work.
+  </p>
+
+  <h2>Permit decision time</h2>
+  <p>
+    The police have 90 days from a complete application to decide on a stay and work permit, and can
+    add 30 days in complex cases. <Src id="permit-decision-time" /> We have not found an official
+    time limit for research or study permits.
+  </p>
+
+  <h2>Housing</h2>
+  <p>
+    Book temporary accommodation first if you can, and view flats in person. You will need a written
+    tenancy agreement to register your address <Src id="tenancy-agreement" />, so ask every landlord
+    before you pay: will you sign a written agreement, and may I register this address with the
+    police? Never send a deposit for a flat that nobody you trust has seen.
+  </p>
+  <p><a href={url("/money/#budget")}>Work out how much money to bring</a></p>
+</Page>

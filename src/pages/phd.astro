@@ -1,0 +1,42 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="PhD candidates" intro="In Croatia, a funded PhD is often a job as well as a degree. The two are separate, and each has its own paperwork.">
+  <h2>The job and the degree</h2>
+  <p>
+    Employed doctoral candidates are normally hired as an <em>asistent</em> (assistant). The job
+    includes research, and at a university also teaching. Assistants have the right and the duty to
+    enrol in doctoral study, and the employer pays for it. <Src id="phd-post-classification" />
+  </p>
+  <p>
+    Research institutes can employ you, but the degree comes from a university. If you are hired by
+    an institute, ask which university you will enrol at, and who handles the enrolment.
+  </p>
+
+  <h2>Your contract</h2>
+  <ul>
+    <li>By law, an assistant's contract lasts six years at a university or five at an institute. <Src id="phd-post-classification" /></li>
+    <li>Contracts tied to a research project can follow the project's length instead. <Src id="hrzz-hosting-agreement-phd" /></li>
+    <li>Two negative yearly reviews in a row end the employment. <Src id="phd-post-classification" /></li>
+  </ul>
+  <p>
+    Compare the contract's end date with the programme's expected length. If the contract is shorter,
+    ask in writing what happens to your pay, fees and permit while you finish.
+  </p>
+
+  <h2>If you are not employed</h2>
+  <p>
+    With a scholarship or your own funds, you would normally hold a study permit. It allows up to 25
+    hours of work a week <Src id="student-permit-2026" />, and only half of that time counts towards
+    long-term residence <Src id="long-term-residence-counting" />.
+  </p>
+
+  <h2>Not covered yet</h2>
+  <p>
+    Finding a supervisor, admission rules, ECTS, publication requirements, thesis submission and the
+    defence. These differ by programme, so check your university's doctoral rules.
+  </p>
+  <p><a href={url("/route/?who=phd")}>See every step for PhD candidates</a></p>
+</Page>

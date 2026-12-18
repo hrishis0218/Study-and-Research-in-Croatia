@@ -1,6 +1,6 @@
 # Site architecture
 
-Target structure. The site itself has not been built yet.
+The first version groups these nine sections into fewer pages; see `src/pages`. The table below is the long-term target.
 
 ## Sections
 
@@ -31,7 +31,7 @@ On GitHub Pages a project site is served from a subpath, so Astro's `base` must 
 | `src/data/source-register.json` | Every sourced rule, with confidence and date |
 | `src/data/institutions.json` | Universities and research institutes |
 
-Pages should refer to a source by its `id`, so that a corrected fee or date changes in one place.
+Pages cite a source with `<Src id="..." />`. The label comes from the register, and an unknown id stops the build. Facts are still written out in the pages, so when a source changes, search `src` for its `id` and update the text too.
 
 ### Institution roles
 

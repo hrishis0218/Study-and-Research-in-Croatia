@@ -1,10 +1,10 @@
 # Content backlog
 
-The website build starts after the permit research is settled.
+The first version of the website is in `src/pages`. Gaps are filled page by page.
 
 ## Now: finish the research foundation
 
-- [ ] Settle the six open questions in the [verification log](../research/verification-log.md)
+- [ ] Settle the five open questions in the [verification log](../research/verification-log.md)
 - [ ] Confirm the remaining Aliens Act findings in the Official Gazette
 - [ ] Open the MZOM hosting pages, the accreditation list and the approved-requests spreadsheet
 - [ ] Confirm the institution inventory in the ministry register; add the missing universities

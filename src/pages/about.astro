@@ -1,0 +1,33 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { REPO, url } from "../site";
+---
+<Page title="How this guide works" intro="An independent, free guide for researchers coming to Croatia. It is not run by the Croatian government or by any university.">
+  <h2>What the labels mean</h2>
+  <ul>
+    <li><Src id="visa-d" /> A current official page supports the statement.</li>
+    <li><Src id="academic-recognition" /> It is true for a named institution. Others may differ.</li>
+    <li><Src id="public-pay" /> The evidence is incomplete, old, conflicting or from an unofficial copy. Ask the responsible office.</li>
+  </ul>
+  <p>Each label links to the <a href={url("/sources/")}>source register</a>. Text without a label is general advice.</p>
+
+  <h2>How it is made</h2>
+  <p>
+    The research and the first version of these pages were produced with Claude, an AI assistant,
+    from published sources. Until a named person has checked a page against its sources, treat it as a
+    draft.
+  </p>
+
+  <h2>What it can't do</h2>
+  <p>
+    It can't tell you what your own legal position is. The police, the tax office, HZZO and your
+    institution decide individual cases, and rules change. The Aliens Act last changed in June 2026.
+  </p>
+
+  <h2>Help improve it</h2>
+  <p>
+    <a href={`${REPO}/issues`}>Report a mistake or suggest a source on GitHub</a>. Please don't post
+    personal documents, permit numbers or other people's details.
+  </p>
+</Page>

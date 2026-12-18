@@ -1,0 +1,42 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="Family" intro="Your permit decides when your family can join you and whether they can work.">
+  <h2>When can they come?</h2>
+  <div class="scroll">
+    <table class="wide">
+      <thead><tr><th>Your permit</th><th>Waiting period</th><th>Can they work?</th></tr></thead>
+      <tbody>
+        <tr><th>Temporary stay for research</th><td>None found. If you apply together, both applications are decided together. <Src id="residence-family" /></td><td>Yes, without a separate permit <Src id="research-stay-no-work-permit" /></td></tr>
+        <tr><th>Stay and work permit, Article 110</th><td>The two-year wait should not apply <Src id="family-two-year-wait" /></td><td>Not researched yet</td></tr>
+        <tr><th>Stay and work permit, Article 97</th><td>You need two continuous years of temporary stay first <Src id="family-two-year-wait" /></td><td>Not researched yet</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Minor children can be exempt from the wait if both parents, or a single parent, hold a stay and
+    work permit. <a href={url("/permits/#article")}>How to tell which article applies</a>
+  </p>
+
+  <h2>What to prepare</h2>
+  <ul>
+    <li>Marriage and birth certificates. Ask the police which need an apostille and a certified translation.</li>
+    <li>Passports valid at least three months longer than the permits</li>
+    <li>Proof of housing, means of support and health insurance</li>
+    <li>A written tenancy agreement. It is needed for family residence applications. <Src id="tenancy-agreement" /></li>
+  </ul>
+
+  <div class="note">
+    <h3>Ask about your children's health insurance before they move</h3>
+    <p>
+      A news report quoting HZZO says children from outside the EU are not insured through an
+      employed parent, and that one family was asked for a large back payment.
+      <Src id="hzzo-children" />
+    </p>
+  </div>
+
+  <h2>Not covered yet</h2>
+  <p>Schools, childcare, unmarried partners, births in Croatia and visits by relatives.</p>
+</Page>

@@ -1,0 +1,39 @@
+---
+import Page from "../layouts/Page.astro";
+import sources from "../data/source-register.json";
+
+const LABEL: Record<string, string> = {
+  verified: "Source",
+  "institution-specific": "One institution",
+  unresolved: "To confirm",
+};
+const EVIDENCE: Record<string, string> = {
+  "page-read": "Official or original page read",
+  "unofficial-law-text": "Unofficial copy of the law read",
+  "search-excerpt": "Search excerpt only",
+};
+const n = (c: string) => sources.filter((s) => s.confidence === c).length;
+---
+<Page title="Sources" intro="Every rule in this guide, where it comes from, and what is still uncertain.">
+  <p>
+    {sources.length} entries: {n("verified")} supported by a current official page,
+    {n("institution-specific")} specific to one institution, and {n("unresolved")} still to confirm.
+    The pages were read with automated tools, and no person has reviewed them yet.
+  </p>
+  {sources.map((s) => (
+    <article class="entry" id={s.id}>
+      <h3>{s.topic}</h3>
+      <p><span class={`src ${s.confidence}`}>{LABEL[s.confidence]}</span> <a href={s.source_url}>{s.authority}</a></p>
+      <p>{s.procedure}</p>
+      <dl>
+        <dt>Applies to</dt><dd>{s.applies_to}</dd>
+        <dt>Timing</dt><dd>{s.timing}</dd>
+        <dt>Costs</dt><dd>{s.fees}</dd>
+        <dt>Documents</dt><dd>{s.documents}</dd>
+        <dt>Law</dt><dd>{s.legal_reference}</dd>
+        <dt>Open points</dt><dd>{s.exceptions}</dd>
+        <dt>Checked</dt><dd>{s.last_checked}. {EVIDENCE[s.evidence]}.</dd>
+      </dl>
+    </article>
+  ))}
+</Page>

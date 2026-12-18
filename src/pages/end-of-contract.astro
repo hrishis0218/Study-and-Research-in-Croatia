@@ -1,0 +1,70 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+import { url } from "../site";
+---
+<Page title="End of contract" intro="Your permit often ends with your contract. Start four to six months ahead, because several deadlines fall before the last working day.">
+  <h2>Key deadlines</h2>
+  <div class="scroll">
+    <table class="wide">
+      <thead><tr><th>When</th><th>What</th><th>For whom</th></tr></thead>
+      <tbody>
+        <tr><th>About 120 days before</th><td>File a new permit application, since a decision can take 90 days plus 30 <Src id="permit-decision-time" /></td><td>Moving to a new employer in Croatia</td></tr>
+        <tr><th>60 days before expiry</th><td>Renew, or apply to stay and look for work <Src id="residence-renewal" /> <Src id="residence-after-research" /></td><td>Research and study permits</td></tr>
+        <tr><th>30 days before expiry</th><td>Apply to extend <Src id="stay-and-work-researchers" /></td><td>Stay and work permits, same employer and job</td></tr>
+        <tr><th>Within 5 days after the job ends</th><td>Notify the Employment Service (HZZ), or the permit can be revoked <Src id="job-end-notice" /></td><td>Stay and work permits</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>If you are staying with the same employer</h2>
+  <p>
+    Get the contract extension signed early enough to file the permit extension on time. If you apply
+    in time, you can normally keep working while you wait. <Src id="stay-and-work-researchers" /> If
+    your job title changes, for example from assistant to senior assistant, ask the police whether
+    that is an extension or a new application.
+  </p>
+
+  <h2>If you are changing employer</h2>
+  <p>
+    A change is generally possible after six months of work on a stay and work permit.
+    <Src id="stay-and-work-researchers" /> Don't start the new job before the police confirm it, and
+    don't assume that a pending application lets you stay.
+  </p>
+
+  <h2>If you want time to look for work</h2>
+  <ul>
+    <li><strong>Research permit, or a Croatian degree:</strong> you can apply for up to one year to look for work or start a business. <Src id="residence-after-research" /></li>
+    <li><strong>Stay and work permit:</strong> you may be unemployed for up to three months, or six on a permit longer than two years. <Src id="job-end-notice" /></li>
+  </ul>
+  <div class="note">
+    <p>
+      It is unclear whether the unemployment period continues once the permit has expired. If your
+      permit and contract end on the same day, get the answer from the police in writing.
+    </p>
+  </div>
+
+  <h2>If you are moving to another EU country</h2>
+  <p>
+    A Croatian permit does not let you work elsewhere. Start the other country's application while
+    your Croatian permit is still valid, because many consulates accept applications only from
+    people who live legally in the country. Holders of a research permit may be able to use EU
+    mobility rules.
+  </p>
+
+  <h2>If you are leaving</h2>
+  <ul>
+    <li>Leave the Schengen area before your permit expires, unless you have another right to stay.</li>
+    <li>Deregister your address with the police. <Src id="leaving-croatia" /></li>
+    <li>Collect your diploma or defence certificate, employment confirmation, payslips and pension record.</li>
+    <li>Settle HZZO, tax, the bank account and the lease. Check the notice period in your tenancy agreement.</li>
+  </ul>
+
+  <h2>If you hope to stay long term</h2>
+  <p>
+    Long-term residence needs five continuous years. A gap between permits can break the count, and
+    study time counts by half. <Src id="long-term-residence-counting" /> Ask the police for your own
+    count well before the contract ends.
+  </p>
+  <p><a href={url("/permits/")}>Compare the permits</a></p>
+</Page>

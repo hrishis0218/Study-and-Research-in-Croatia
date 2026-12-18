@@ -1,0 +1,43 @@
+---
+import Page from "../layouts/Page.astro";
+import Src from "../components/Src.astro";
+---
+<Page title="Health insurance" intro="Public insurance is run by HZZO. How you join depends on whether you have a job in Croatia.">
+  <div class="scroll">
+    <table class="wide">
+      <thead><tr><th>Your situation</th><th>Who registers you</th><th>Who pays</th></tr></thead>
+      <tbody>
+        <tr><th>Employed in Croatia</th><td>Your employer; ask for confirmation</td><td>The employer, 16.5% on top of gross pay <Src id="contribution-rates" /></td></tr>
+        <tr><th>Scholarship for study or research</th><td>The scholarship provider, unless the contract says otherwise <Src id="hzzo-registration" /></td><td>The provider, unless the contract says otherwise</td></tr>
+        <tr><th>Student with your own insurance</th><td>You are exempt from HZZO, with proof of cover <Src id="hzzo-registration" /></td><td>You pay for your own care or policy</td></tr>
+        <tr><th>On temporary stay with no other cover</th><td>You, within eight days of the stay being approved <Src id="hzzo-registration" /></td><td>You, monthly <Src id="hzzo-monthly-amount" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>The one-off back payment</h2>
+  <p>
+    People who join HZZO without a job or other basis must first pay one lump sum for an earlier
+    period, capped at 12 months. The period starts when their previous insurance ended.
+    <Src id="hzzo-one-off-payment" />
+  </p>
+  <p>
+    At the lowest 2026 rate, 12 months comes to about EUR 1,500. <Src id="hzzo-monthly-amount" />
+    Keep proof of your previous insurance and its end date, because it may shorten the period.
+  </p>
+  <div class="note">
+    <h3>Open questions</h3>
+    <ul>
+      <li>Employees do not appear to owe this payment, but HZZO's page does not say so directly.</li>
+      <li>It is unclear how the period is counted if you were never insured in Croatia or the EU.</li>
+      <li>Children of employed parents from outside the EU may not be covered through the parent, which could mean a separate payment. <Src id="hzzo-children" /> Ask HZZO in writing before your family moves.</li>
+    </ul>
+  </div>
+
+  <h2>Using the system</h2>
+  <p>
+    Your family doctor is the first contact for anything that is not an emergency, and refers you to
+    specialists. <Src id="choosing-gp" /> Co-payments and supplementary insurance
+    (<em>dopunsko osiguranje</em>) are not covered here yet; ask HZZO or your HR office.
+  </p>
+</Page>

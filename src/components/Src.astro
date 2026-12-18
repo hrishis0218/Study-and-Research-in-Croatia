@@ -1,0 +1,17 @@
+---
+// Links a statement to its entry in the source register.
+// The build fails on an unknown id, so a page cannot cite a source that is not there.
+import sources from "../data/source-register.json";
+import { url } from "../site";
+
+const { id } = Astro.props as { id: string };
+const source = sources.find((s) => s.id === id);
+if (!source) throw new Error(`Unknown source id "${id}"`);
+
+const label = {
+  verified: "Source",
+  "institution-specific": "One institution",
+  unresolved: "To confirm",
+}[source.confidence];
+---
+<a class={`src ${source.confidence}`} href={url(`/sources/#${id}`)} aria-label={`${label}: ${source.topic}`}>{label}</a>

@@ -25,9 +25,25 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 | [Compulsory health insurance for foreigners on temporary stay](#hzzo-registration) | verified | page-read | 2026-12-17 |
 | [One-off HZZO payment for an earlier period](#hzzo-one-off-payment) | verified | page-read | 2026-12-17 |
 | [Health insurance for children of employed third-country nationals](#hzzo-children) | unresolved | search-excerpt | 2026-12-17 |
-| [Getting an OIB as a foreign national](#oib-foreigners) | unresolved | search-excerpt | 2026-12-17 |
+| [Getting an OIB as a foreign national](#oib-foreigners) | verified | page-read | 2026-12-17 |
 | [Income tax on employment, 2026](#income-tax-2026) | unresolved | search-excerpt | 2026-12-17 |
 | [Income Tax Act amendment for 2027](#income-tax-2027) | verified | page-read | 2026-12-17 |
+| [Long-stay visa (visa D)](#visa-d) | verified | page-read | 2026-12-17 |
+| [Which nationalities need a visa](#who-needs-a-visa) | unresolved | search-excerpt | 2026-12-17 |
+| [Who files the stay and work permit application](#permit-filing) | unresolved | page-read | 2026-12-17 |
+| [How long the police have to decide a stay and work permit](#permit-decision-time) | verified | page-read | 2026-12-17 |
+| [Assessment of a foreign degree for employment](#degree-assessment) | verified | page-read | 2026-12-17 |
+| [Academic recognition for doctoral enrolment](#academic-recognition) | institution-specific | page-read | 2026-12-17 |
+| [Pension and health contributions on salary](#contribution-rates) | unresolved | search-excerpt | 2026-12-17 |
+| [Pay of assistants and senior assistants](#public-pay) | unresolved | search-excerpt | 2026-12-17 |
+| [Lowest monthly health contribution in 2026](#hzzo-monthly-amount) | unresolved | search-excerpt | 2026-12-17 |
+| [Right to a basic bank account](#basic-bank-account) | unresolved | search-excerpt | 2026-12-17 |
+| [Choosing a family doctor](#choosing-gp) | unresolved | search-excerpt | 2026-12-17 |
+| [Why you need a written tenancy agreement](#tenancy-agreement) | unresolved | search-excerpt | 2026-12-17 |
+| [Working visits of up to 90 days](#short-visit-work) | verified | page-read | 2026-12-17 |
+| [Short stays in the Schengen area](#schengen-90-180) | unresolved | search-excerpt | 2026-12-17 |
+| [Telling the authorities that a job has ended](#job-end-notice) | verified | page-read | 2026-12-17 |
+| [Deregistering when you leave](#leaving-croatia) | unresolved | search-excerpt | 2026-12-17 |
 
 <a id="residence-research-conditions"></a>
 
@@ -147,7 +163,7 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Documents:** Fixed-term employment contract
 - **Fees and amounts:** Doctoral study is paid for by the university or institute
 - **Timing:** Fixed-term contract of six years at a higher education institution or five years at a research institute
-- **Exceptions and open points:** Art. 110 point 12 of the Aliens Act covers scientific, scientific-teaching 'or other research posts'. Associate posts are not named, so an assistant would have to qualify under 'other research posts'. No published source found settles this. The duty to enrol does not apply to assistants in the arts or at polytechnics. Check for later amendments to NN 119/22.
+- **Exceptions and open points:** Art. 110 point 12 of the Aliens Act covers scientific, scientific-teaching 'or other research posts'. Associate posts are not named, so an assistant would have to qualify under 'other research posts'. No published source found settles this. The duty to enrol does not apply to assistants in the arts or at polytechnics. Check for later amendments to NN 119/22. Contracts signed under earlier rules, or tied to a project, can be shorter.
 
 <a id="hosting-agreement-as-contract"></a>
 
@@ -348,16 +364,16 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 
 ## Getting an OIB as a foreign national
 
-- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Confidence:** verified (page-read, 2026-12-17)
 - **Applies to:** All foreign nationals who need an OIB
 - **Authority:** Tax Administration (Porezna uprava)
-- **Source:** <https://porezna-uprava.gov.hr/hr/dodjeljivanje-oib-a/4338>
-- **Legal reference:** OIB Act and Ordinance (NN 1/2009 and later changes)
-- **Procedure:** Submit the application form with identification. EU/EEA citizens can also apply online through e-Građani.
-- **Documents:** Application form (available in Croatian, English and German); passport, or an EU identity card, or home-country ID with proof of citizenship
-- **Fees and amounts:** Not yet researched
-- **Timing:** Not yet researched
-- **Exceptions and open points:** Read as search excerpts only. Check whether the OIB is assigned automatically during residence registration.
+- **Source:** <https://porezna-uprava.gov.hr/en/foreign-person/7873>
+- **Legal reference:** OIB Act
+- **Procedure:** Registering residence: through the police (MUP). For any other reason: in person at the local Tax Administration office, or through a proxy. EU and EEA citizens can also apply online.
+- **Documents:** Application form (Croatian, English or German), and passport with a copy
+- **Fees and amounts:** Not stated on the page
+- **Timing:** Not stated on the page
+- **Exceptions and open points:** The page does not describe applying through an embassy. A power of attorney must be in Croatian or translated.
 
 <a id="income-tax-2026"></a>
 
@@ -388,3 +404,243 @@ Generated from `src/data/source-register.json`. Edit the JSON, then run `node sc
 - **Fees and amounts:** No change found to the personal allowance or the general rates. Employment income tax is halved for residents of Group I local units and Vukovar.
 - **Timing:** In force from 1 January 2027
 - **Exceptions and open points:** Municipal rates for 2027 can still change separately. Check the Tax Administration table in January.
+
+<a id="visa-d"></a>
+
+## Long-stay visa (visa D)
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Third-country nationals who need a visa to enter Croatia
+- **Authority:** Ministry of Foreign and European Affairs (MVEP)
+- **Source:** <https://mvep.gov.hr/services-for-citizens/consular-information-22802/visas-22807/issuance-procedure/applying-for-long-stay-visa-d-and-supporting-documents/259933>
+- **Legal reference:** Aliens Act, Art. 35
+- **Procedure:** Two cases. If a temporary stay or a stay and work permit has already been granted, the visa lets you enter and collect the card. Students and researchers with a hosting agreement may instead use it to enter and apply for temporary stay at a police station. Apply in person at an embassy, consulate or VFS Global centre.
+- **Documents:** For those applying for stay at a police station: signed form, passport issued in the last 10 years with two blank pages, 35x45 mm photo, hosting agreement or certificate of enrolment, 30-day Schengen medical insurance of at least EUR 30,000, evidence of transport, proof of payment, fingerprints
+- **Fees and amounts:** EUR 93, plus a service fee at VFS Global
+- **Timing:** Permit already granted: from 3 months before to 3 months after it starts. Applying for stay at a police station: from 6 months to 15 days before travel. After entry, go to the police within 30 days of the start of the visa.
+- **Exceptions and open points:** CONFLICT: another MVEP page and several VFS pages say 2 months, not 3, when a permit has been granted. Applying within 2 months satisfies both. The page gives no decision time.
+
+<a id="who-needs-a-visa"></a>
+
+## Which nationalities need a visa
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Third-country nationals
+- **Authority:** Ministry of Foreign and European Affairs (MVEP)
+- **Source:** <https://mvep.gov.hr/services-for-citizens/consular-information-22802/visas-22807/visa-requirements-overview-22879/22879>
+- **Legal reference:** Schengen visa rules
+- **Procedure:** Select your country in the ministry's overview.
+- **Documents:** Passport
+- **Fees and amounts:** None
+- **Timing:** Check before every trip; the list changes
+- **Exceptions and open points:** The overview was seen as an excerpt. Link to it and do not copy the list.
+
+<a id="permit-filing"></a>
+
+## Who files the stay and work permit application
+
+- **Confidence:** unresolved (page-read, 2026-12-17)
+- **Applies to:** Third-country nationals with a Croatian employer
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-croatia_en>
+- **Legal reference:** Aliens Act
+- **Procedure:** The worker can apply at a Croatian embassy or consulate, or at a police station if no visa is needed to enter. The employer can also file with the police.
+- **Documents:** Passport copy, 30x35 mm photo, means of support, criminal record statement, employment contract, evidence of qualifications
+- **Fees and amounts:** EUR 74.32, plus EUR 31.85 and EUR 9.29 for the card. Total EUR 115.46.
+- **Timing:** See permit-decision-time
+- **Exceptions and open points:** The portal page is dated 1 April 2025. Ask the institution who files.
+
+<a id="permit-decision-time"></a>
+
+## How long the police have to decide a stay and work permit
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Applicants for stay and work permits
+- **Authority:** Croatian Parliament; MUP
+- **Source:** <https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_55_692.html>
+- **Legal reference:** NN 55/26, Art. 18, amending Aliens Act Art. 91
+- **Procedure:** The period runs from a complete application.
+- **Documents:** Complete application
+- **Fees and amounts:** None
+- **Timing:** 90 days, which can be extended by 30 days
+- **Exceptions and open points:** Does not cover temporary stay for research or study.
+
+<a id="degree-assessment"></a>
+
+## Assessment of a foreign degree for employment
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** People with a foreign higher education qualification
+- **Authority:** Agency for Science and Higher Education (AZVO)
+- **Source:** <https://www.azvo.hr/en/foreign-education-qualifications/assessment-of-foreign-higher-education-qualifications/guidelines-for-starting-the-procedure-for-assessment-of-foreign-higher-education-qualification/>
+- **Legal reference:** Act on recognition and assessment of foreign educational qualifications
+- **Procedure:** Send the documents to AZVO in Zagreb by post. Regulated professions need a separate decision from the competent authority.
+- **Documents:** Form, original diploma or certified copy, transcript or diploma supplement, earlier degrees, passport or ID copy, citizenship certificate, proof of payment, CV, description of education. Certified translation unless the documents are in English or certain other languages in Latin script.
+- **Fees and amounts:** EUR 60, plus bank charges
+- **Timing:** Not stated on the page
+- **Exceptions and open points:** The page does not say whether an apostille is needed. Ask AZVO.
+
+<a id="academic-recognition"></a>
+
+## Academic recognition for doctoral enrolment
+
+- **Confidence:** institution-specific (page-read, 2026-12-17)
+- **Applies to:** People enrolling at the University of Zagreb with a foreign degree
+- **Authority:** University of Zagreb
+- **Source:** <https://www.unizg.hr/homepage/study-at-the-university-of-zagreb/academic-recognition-of-foreign-higher-education-qualifications/>
+- **Legal reference:** Fee ordinance, NN 85/2023
+- **Procedure:** Separate from AZVO assessment, and handled by the university. Other universities run their own procedure.
+- **Documents:** Application form, required documents, proof of payment
+- **Fees and amounts:** EUR 60
+- **Timing:** A decision should be made within two months of a complete application
+- **Exceptions and open points:** The page does not mention doctoral study by name.
+
+<a id="contribution-rates"></a>
+
+## Pension and health contributions on salary
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Employees in Croatia
+- **Authority:** Tax Administration (Porezna uprava)
+- **Source:** <https://porezna-uprava.gov.hr/hr/doprinosi/4585>
+- **Legal reference:** Contributions Act
+- **Procedure:** Pension contributions of 20% come out of gross pay (15% and 5% for people in both pension pillars). The employer pays 16.5% for health insurance on top of gross pay.
+- **Documents:** None
+- **Fees and amounts:** 20% of gross pay from the employee; 16.5% on top from the employer
+- **Timing:** Paid with each salary
+- **Exceptions and open points:** Read as a search excerpt only. Open the page before relying on it. An amendment to the Contributions Act was published in December 2026 (NN 142/26) and has not been read.
+
+<a id="public-pay"></a>
+
+## Pay of assistants and senior assistants
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Staff at public universities and institutes
+- **Authority:** Government of Croatia
+- **Source:** <https://www.nsz.hr/wp-content/uploads/2024/02/Tablica_uz_uredbu_usvojena.pdf>
+- **Legal reference:** Regulation on job titles and coefficients in public services, NN 22/24
+- **Procedure:** Basic gross pay is the coefficient times the base. Assistant 2.01, senior assistant 2.55. Base reported as EUR 1,025 from 1 August 2026.
+- **Documents:** None
+- **Fees and amounts:** EUR 2,060.25 gross for an assistant and EUR 2,613.75 for a senior assistant, before supplements
+- **Timing:** The base changes several times a year
+- **Exceptions and open points:** The table was seen as an excerpt on a union site, and the base on pay-comparison sites. Confirm both in the Official Gazette. Project contracts may differ.
+
+<a id="hzzo-monthly-amount"></a>
+
+## Lowest monthly health contribution in 2026
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** People who pay their own HZZO contribution
+- **Authority:** Ministry of Finance
+- **Source:** <https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_12_150_2237.html>
+- **Legal reference:** NN 150/25, Art. 3
+- **Procedure:** The lowest monthly base is EUR 757.34. At 16.5% that is EUR 124.96 a month.
+- **Documents:** None
+- **Fees and amounts:** EUR 124.96 a month; EUR 1,499.52 for 12 months
+- **Timing:** 2026 only
+- **Exceptions and open points:** The multiplication is ours. Confirm with HZZO that this base applies to foreigners on temporary stay. Read as a search excerpt only. Open the page before relying on it.
+
+<a id="basic-bank-account"></a>
+
+## Right to a basic bank account
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Anyone legally resident in the EU
+- **Authority:** Croatian National Bank (HNB)
+- **Source:** <https://hnb.hr/en/about-us/consumer-protection/key-information/payment-accounts/basic-account>
+- **Legal reference:** Act on comparability of fees and access to basic accounts
+- **Procedure:** Ask a bank for a basic account (osnovni račun) if an ordinary one is refused.
+- **Documents:** Ask the bank; usually passport and OIB
+- **Fees and amounts:** Banks may charge a fee
+- **Timing:** Not stated in the excerpt
+- **Exceptions and open points:** A bank can still refuse on money-laundering grounds. Read as a search excerpt only. Open the page before relying on it.
+
+<a id="choosing-gp"></a>
+
+## Choosing a family doctor
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** People insured with HZZO
+- **Authority:** Croatian Health Insurance Fund (HZZO)
+- **Source:** <https://gov.hr/en/ehzzo-2554/2553>
+- **Legal reference:** Compulsory Health Insurance Act
+- **Procedure:** Choose one general practitioner and one dentist. Women can also choose a gynaecologist. The choice can be made through the eHZZO service.
+- **Documents:** HZZO insurance
+- **Fees and amounts:** None
+- **Timing:** A choice lasts at least one year
+- **Exceptions and open points:** A doctor with a full list can refuse. Read as a search excerpt only. Open the page before relying on it.
+
+<a id="tenancy-agreement"></a>
+
+## Why you need a written tenancy agreement
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Anyone renting in Croatia
+- **Authority:** Government of Croatia (gov.hr)
+- **Source:** <https://www.gov.hr/en/finding-a-place-to-stay-and-live/2002>
+- **Legal reference:** Not stated
+- **Procedure:** The written agreement sets the rent, other rights and obligations and the notice period. You need it to register your address, and for family members' residence applications.
+- **Documents:** Written tenancy agreement
+- **Fees and amounts:** None
+- **Timing:** Before registering your address
+- **Exceptions and open points:** Read as a search excerpt only. Open the page before relying on it.
+
+<a id="short-visit-work"></a>
+
+## Working visits of up to 90 days
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Visiting scientists from outside the EEA
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://mup.gov.hr/aliens-281621/stay-and-work/281663>
+- **Legal reference:** Aliens Act
+- **Procedure:** A work registration certificate (potvrda o prijavi rada) covers scientists on scientific or professional development, or taking part in projects important for Croatia, and lecturers at organised conferences and seminars. The visitor or the host applies to the police before the work starts.
+- **Documents:** Contract or similar document, travel document
+- **Fees and amounts:** EUR 39.82
+- **Timing:** Up to 90 days in a calendar year
+- **Exceptions and open points:** This is MUP's English page, which is out of date on other points. The Croatian page confirms the 90 days and the scientist categories.
+
+<a id="schengen-90-180"></a>
+
+## Short stays in the Schengen area
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Third-country nationals
+- **Authority:** Ministry of Foreign and European Affairs (MVEP)
+- **Source:** <https://mvep.gov.hr/services-for-citizens/consular-information-22802/visas-22807/visa-requirements-overview-22879/22879>
+- **Legal reference:** Schengen Borders Code, Art. 6
+- **Procedure:** Up to 90 days in any 180-day period across the whole Schengen area, with or without a visa requirement.
+- **Documents:** Passport; visa if required
+- **Fees and amounts:** None
+- **Timing:** 90 days in any 180
+- **Exceptions and open points:** This is permission to stay, not to work. Read as a search excerpt only. Open the page before relying on it.
+
+<a id="job-end-notice"></a>
+
+## Telling the authorities that a job has ended
+
+- **Confidence:** verified (page-read, 2026-12-17)
+- **Applies to:** Holders of stay and work permits
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://mup.gov.hr/stranci-281595/281595>
+- **Legal reference:** Aliens Act
+- **Procedure:** Notify the Employment Service (HZZ) that the job has ended.
+- **Documents:** Not stated
+- **Fees and amounts:** None
+- **Timing:** Within 5 days. The permit can be revoked otherwise. Permitted unemployment is up to 3 months on a permit of under two years and up to 6 months on a longer one.
+- **Exceptions and open points:** Not settled: whether several consecutive permits are added together, and whether the period can run past the permit's expiry date.
+
+<a id="leaving-croatia"></a>
+
+## Deregistering when you leave
+
+- **Confidence:** unresolved (search-excerpt, 2026-12-17)
+- **Applies to:** Third-country nationals with a registered address
+- **Authority:** Ministry of the Interior (MUP)
+- **Source:** <https://mup.gov.hr/gradjani-281562/moji-dokumenti-281563/stranci-333/drzavljani-trecih-zemalja/281820>
+- **Legal reference:** Aliens Act
+- **Procedure:** Deregister your address with the police. Temporary stay ends when you do.
+- **Documents:** Not stated
+- **Fees and amounts:** Not stated
+- **Timing:** Before you leave
+- **Exceptions and open points:** The page is several years old. Read as a search excerpt only. Open the page before relying on it.

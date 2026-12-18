@@ -1,0 +1,50 @@
+---
+import Page from "../layouts/Page.astro";
+import { SITE_NAME, url } from "../site";
+---
+<Page title={SITE_NAME} home>
+  <div class="hero">
+    <div>
+      <h1>Coming to Croatia for research?</h1>
+      <p>
+        Follow the whole route, from the offer to the end of your contract. Written for PhD
+        candidates, postdocs and visitors from outside the EU and EEA.
+      </p>
+    </div>
+    <nav class="post" aria-label="Choose your route">
+      <a class="sign" href={url("/route/?who=phd")}><strong>PhD candidate</strong>You have an offer, or want one</a>
+      <a class="sign" href={url("/route/?who=postdoc")}><strong>Postdoc</strong>You have, or will soon have, a doctorate</a>
+      <a class="sign" href={url("/route/?who=visiting")}><strong>Visiting researcher</strong>You are coming for a limited stay</a>
+    </nav>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>Where are you now?</h2>
+      <ul class="links">
+        <li><a href={url("/before-you-accept/")}>Deciding on an offer</a><span>What to ask the institution first</span></li>
+        <li><a href={url("/before-arrival/")}>Preparing to move</a><span>Documents, degree recognition and visas</span></li>
+        <li><a href={url("/first-30-days/")}>Just arrived</a><span>Address, OIB, bank and doctor</span></li>
+        <li><a href={url("/end-of-contract/")}>Contract ending</a><span>Deadlines for staying, moving or leaving</span></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Common questions</h2>
+      <ul class="links">
+        <li><a href={url("/permits/")}>Which permit will I get?</a><span>Three routes compared</span></li>
+        <li><a href={url("/money/")}>What will I take home?</a><span>Salary and budget calculators</span></li>
+        <li><a href={url("/family/")}>Can my family come?</a><span>Waiting periods and work</span></li>
+        <li><a href={url("/institutions/")}>Where could I work?</a><span>Universities and public institutes</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="note">
+    <h2>How far you can trust each statement</h2>
+    <p>
+      Rules carry a label. <strong>Source</strong> means a current official page supports it.
+      <strong>To confirm</strong> means the evidence is incomplete, old or conflicting, so ask
+      the responsible office. <a href={url("/about/")}>How this guide works</a>
+    </p>
+  </div>
+</Page>
